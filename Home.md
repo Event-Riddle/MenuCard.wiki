@@ -1,5 +1,5 @@
-## Welcome to the Riddle cook book!
+## Welcome to the Riddle Menu Card!
 
-All informations according Riddle can be found in this wiki. 
+Everything what Riddle serves you can find here. 
 
 * [design notes](Design Notes)
