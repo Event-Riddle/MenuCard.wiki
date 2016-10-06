@@ -1,3 +1,5 @@
-# Welcome to the Riddle cookbook!
+## Welcome to the Riddle cook book!
+
+All informations according Riddle can be found in this wiki. 
 
 * [design notes](Design Notes)
