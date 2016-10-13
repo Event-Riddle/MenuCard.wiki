@@ -1,6 +1,6 @@
 #Cuisine
 
--Design
--Code-architecture
--UI
+- Design
+- Code-architecture
+- UI
 
