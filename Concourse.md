@@ -2,7 +2,7 @@ _Author: Julian Skupnjak (Software Engineer @ IBM Cloud)_
 
 # CI/CD Pipeline
 
-As CI/CD Pipeline for our microservices we use **Pivotal Concourse**. Concourse provides a simple and scalable pipeline with a streamlined UI, which gives the developer fast feedback. Moreover, it comes with CloudFoundry specific resources out of the box. 
+As CI/CD Pipeline for our microservices we use **Pivotal Concourse** (https://concourse.ci). Concourse provides a simple and scalable pipeline with a streamlined UI, which gives the developer fast feedback. Moreover, it comes with CloudFoundry specific resources out of the box. 
 
 ## Riddle Pipeline Link
 
