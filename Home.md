@@ -5,7 +5,7 @@ Everything what Riddle serves you can find here.
   * [How to use this wiki](howto)
   * [Design Notes](design notes)
 * Microservices
-  * Cuisine
+  * [Cuisine](Cuisine)
   * Lucullus
   * Riddle-API
   * Riddle-Screen
