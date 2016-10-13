@@ -10,3 +10,7 @@ Everything what Riddle serves you can find here.
   * Riddle-API
   * Riddle-Screen
   * Honey-Pot
+* Development
+  * [CI/CD Pipeline](Concourse)
+  * Git-Repository
+  * Slack
