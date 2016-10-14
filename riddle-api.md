@@ -2,7 +2,7 @@ _Author: Julian Skupnjak (Software Engineer @ IBM Bluemix)
 
 # Lucullus API
 
-"Riddle API" is not right anymore. More precisely it is the Lucullus API with the corresponding Lucullus DB. (Naming will be adjusted in the Wiki and project)
+The naming "Riddle API" is not really right. More precisely the naming should be "Lucullus API". _(Naming will be adjusted in the Wiki and project)_
 
 **Link:** http://riddle-api.mybluemix.net/
 
