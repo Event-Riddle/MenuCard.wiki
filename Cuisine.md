@@ -7,7 +7,7 @@ The kitchen is mainly concerned with the construction of the Ui.
 
 ##Design
 At the same time, we have kept to the colors and shapes of [IBM Bluemix](https://console.ng.bluemix.net/). In addition to our own css, we have also used [Bootstrap](http://getbootstrap.com/) and other libraries to generate a fast development.
-Since Bluemix used [material design](https://material.io/guidelines/) we have rebuild from own interest styling parts but we have also use plugins from other developers to guarantee a unique user experience. 
+Since Bluemix used [material design](https://material.io/guidelines/) we have rebuild styling parts but we also use stylings from other developers to guarantee a unique user experience. 
 Gadgets have also been implemented, e.g. Drag and drop or connection pulping elements with svg.
 In order To show the user that his activities trigger something and keep in active in the happening.
 
