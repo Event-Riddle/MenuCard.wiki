@@ -13,7 +13,7 @@ In order To show the user that his activities trigger something and keep in acti
 
 ###first concept
 
-![ui_](https://github.com/Event-Riddle/MenuCard/blob/master/img/ui.PNG)
+![ui_](https://github.com/Event-Riddle/MenuCard/blob/master/img/ui_pic.PNG)
 ![ui](https://github.com/Event-Riddle/MenuCard/blob/master/img/ui_components.PNG)
 ##Code-architecture
 
