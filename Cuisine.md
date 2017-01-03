@@ -11,6 +11,10 @@ Since Bluemix used [material design](https://material.io/guidelines/) we have re
 Gadgets have also been implemented, e.g. Drag and drop or connection pulping elements with svg.
 In order To show the user that his activities trigger something and keep in active in the happening.
 
+###first concept
+
+
+
 ##Code-architecture
 
 
