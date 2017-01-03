@@ -12,7 +12,7 @@ Everything what Riddle serves you can find here.
     * [Cuisine](Cuisine)
     * Lucullus
     * [Riddle-API](riddle-api)
-    * Riddle-Screen
+    * [Riddle-Screen](riddle-screen)
     * Honey-Pot
   * Development
     * [CI/CD Pipeline](Concourse)
