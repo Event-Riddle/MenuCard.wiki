@@ -2,7 +2,7 @@ _Author: Charalampos Georgiadis (Software Engineer @ axregio3)
 
 #Cuisine
 
-The kitchen is mainly concerned with the construction of the Ui.
+The cuisine is mainly concerned with the construction of the Ui.
 
 ##UI
 [AngularJs](https://angularjs.org/) was used to guarantee scalability and re-usability of the code. AngularJs offers many advantages when it comes to develope dynamic web applications e.g. declerative data binding, directives, MVW, MVVM, MVC, dependency injection and great testability story all implemented with pure client-side JavaScript!. 
