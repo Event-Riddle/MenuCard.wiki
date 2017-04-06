@@ -7,7 +7,7 @@ Everything what Riddle serves you can find here.
   * [About](About)
 * Project
   * Project Definition
-  * [Design Notes](design notes)  
+  * [Design Notes](design-notes)  
   * Microservices
     * [Cuisine](Cuisine)
     * Lucullus
