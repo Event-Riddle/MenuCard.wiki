@@ -29,6 +29,17 @@ With CanvasJs and the connection via websockets to the hhz-proton-server we make
 #### Example for loading behaviour
  ![agView](https://github.com/hhz-hackathon-2017/IotHackathon/blob/master/angular.view.png)
 
+## Design
+At the same time, we have kept to the colors and shapes of [IBM Bluemix](https://console.ng.bluemix.net/). In addition to our own css, we have also used [Bootstrap](http://getbootstrap.com/) and other libraries to generate a fast development.
+Since Bluemix used [material design](https://material.io/guidelines/) we have rebuild styling parts but we also use stylings from other developers to guarantee a unique user experience. 
+Gadgets have also been implemented, e.g. Drag and drop or connection pulping elements with svg.
+In order To show the user that his activities trigger something and keep in active in the happening.
+
+### first concept
+
+![ui_](https://github.com/Event-Riddle/MenuCard/blob/master/img/ui_pic.PNG)
+![ui](https://github.com/Event-Riddle/MenuCard/blob/master/img/ui_components.PNG)
+
 ### index.html
 All librarys, controller, models and router are bound in the index.html.
 By using the AngularJs widget "ui-view" the individual html pages are loaded dynamically to the index.html.
