@@ -19,7 +19,7 @@ library and add it to your css folder.
 
 ## CanvasJS
 To show the incoming events we gonna use [CanvasJS](http://canvasjs.com/). 
-With CanvasJs and the connection via websockets to the hhz-proton-server we make responsive charts which run across devices.
+With CanvasJs and the connection via websockets to the luculus we make responsive charts which run across devices.
 
 # Structure
 
