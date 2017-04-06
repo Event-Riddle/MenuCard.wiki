@@ -42,14 +42,7 @@ By using the AngularJs widget "ui-view" the individual html pages are loaded dyn
 To get structure to our project external libraries are separated from our own doveloped module-libraries.
 
 ```
-(function () {
-  angular.module('hackarthon',[
 
-    'hackarthon.core',
-    'hackarthon.dashboard'
-
-  ]);
-})();
 ```
 
 ### core.model
@@ -71,15 +64,7 @@ In the core model third party libraries are added. actually we don't use other a
 The core router is responsible for the routing between the individual html pages and the other routers. In case of non-existent destination addresses, the dashboard is always called.
 
 ```
-(function(){
-    angular
-        .module('hackarthon.core')
-        .config(function($urlRouterProvider, $stateProvider){
-          $urlRouterProvider
 
-            .otherwise('/dashboard');
-        });
-})();
 ```
 
 ## dashboard
