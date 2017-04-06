@@ -38,6 +38,9 @@ In order To show the user that his activities trigger something and keep in acti
 ![ui_](https://github.com/Event-Riddle/MenuCard/blob/master/img/ui_pic.PNG)
 ![ui](https://github.com/Event-Riddle/MenuCard/blob/master/img/ui_components.PNG)
 
+
+## Code-architecture
+
 ### index.html
 All librarys, controller, models and router are bound in the index.html.
 By using the AngularJs widget "ui-view" the individual html pages are loaded dynamically to the index.html.
@@ -88,8 +91,6 @@ Check the UI:
 http://riddle.mybluemix.net/#/struct
 
 
-
-## Code-architecture
 
 
 
