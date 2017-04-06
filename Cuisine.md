@@ -1,8 +1,6 @@
 _Author: Charalampos Georgiadis (Software Engineer @ axregio3)
 
-# Cuisine
-
-The cuisine is mainly concerned with the construction of the Ui.
+Cuisine is mainly concerned with the construction of the Ui.
 
 # Components
 
@@ -61,7 +59,7 @@ In the core model third party libraries are added. actually we don't use other a
 
 ```
 (function () {
-  angular.module('hackarthon.core',[
+  angular.module('riddle.core',[
 
     'ui.router',
     'third-party'
