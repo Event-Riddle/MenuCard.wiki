@@ -79,11 +79,6 @@ The core router is responsible for the routing between the individual html pages
 
 ```
 
-## dashboard
-
-### dashboard.ctr.js
-#### connection
-
 ## User Web Interface
 
 Check the UI:
