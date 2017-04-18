@@ -18,6 +18,7 @@ We use Bootstrap for the styling of the UI. To add Bootstrap to your project you
 library and add it to your css folder.
 
 ## CanvasJS
+Comming soon!
 To show the incoming events we gonna use [CanvasJS](http://canvasjs.com/). 
 With CanvasJs and the connection via websockets to the luculus we make responsive charts which run across devices.
 
