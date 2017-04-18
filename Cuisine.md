@@ -108,6 +108,10 @@ We use the AngularJs pattern for mvc to divide our application into three interc
 - Components can also include their own widget which in turn bring their own mvc with them. We've used widget to separate bootstrap modals and their logic 
 `(see Cuisine / public / components / detail / widgetEditFilter / widgetEditFilter.ctrl.js)`
 
+# good to know
+
+## detail/service.cDB.js
+
 
 ## User Web Interface
 
