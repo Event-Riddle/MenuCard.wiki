@@ -102,7 +102,12 @@ The core router is responsible for the routing between the individual html pages
 })();
 ```
 ### public/components
-Each component has its own logic for its modules, controllers, routers and hmtls. We use the AngularJs pattern for mvc to divide our application into three interconnected parts in order to separate internal representations of information from the ways that information is presented to and accepted from the user.
+
+We use the AngularJs pattern for mvc to divide our application into three interconnected parts in order to separate internal representations of information from the ways that information is presented to and accepted from the user.
+- Each `Cuisine/public/components/` has its own logic for its modules, controllers, routers and hmtls.
+- Components can also include their own widget which in turn bring their own mvc with them. We've used widget to separate bootstrap modals and their logic 
+`(see Cuisine / public / components / detail / widgetEditFilter / widgetEditFilter.ctrl.js)`
+
 
 ## User Web Interface
 
