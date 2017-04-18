@@ -19,6 +19,7 @@ library and add it to your css folder.
 
 ## CanvasJS
 Comming soon!
+
 To show the incoming events we gonna use [CanvasJS](http://canvasjs.com/). 
 With CanvasJs and the connection via websockets to the luculus we make responsive charts which run across devices.
 
@@ -51,21 +52,33 @@ By using the AngularJs widget "ui-view" the individual html pages are loaded dyn
         <!--Content here -->
   </div>
 ```
-### app.model
+### app.module
 To get structure to our project external libraries are separated from our own doveloped module-libraries.
 
 ```
 
+(function () {
+  angular.module('riddle',[
+
+    'riddle.core',
+    'riddle.structure',
+    'riddle.content',
+    'riddle.detail'
+  ]);
+})();
 ```
 
-### core.model
-In the core model third party libraries are added. actually we don't use other angular libs but we provide with the core model scalability,  you can just inject angular libs to the root scope by reference the third party libraries in the core model.
+### core.module
+In the core module third party libraries are added. We use different kind of vendor libs to provide more funktionality in the Ui. You can just inject angular libs to the root scope by reference the third party libraries in the core model.
 
 ```
 (function () {
   angular.module('riddle.core',[
-
     'ui.router',
+    'ui.router.stateHelper',
+    'gm.dragDrop',
+    'ngSanitize',
+    'ngResource',
     'third-party'
 
   ]);
@@ -74,10 +87,19 @@ In the core model third party libraries are added. actually we don't use other a
 ```
 
 ### core.router
-The core router is responsible for the routing between the individual html pages and the other routers. In case of non-existent destination addresses, the dashboard is always called.
+The core router is responsible for the routing between the individual html pages and the other routers. In case of non-existent destination addresses, /struct is always called.
 
 ```
+(function(){
+    angular
+        .module('riddle.core')
+        .config(function($urlRouterProvider, $stateProvider){
 
+          $urlRouterProvider
+          .otherwise('/struct');
+
+        });
+})();
 ```
 
 ## User Web Interface
