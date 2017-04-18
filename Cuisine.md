@@ -125,9 +125,43 @@ The interface provides three public methods to separate view logic and database 
           }
 ```
 
-## detail/service.cDB.js
+## detail/service.api.js
 In order to offer faster data processing and static variables, a service interface was implemented. That offers a browser internal database.
 ` Cuisine/public/components/detail/service.api.js`
+
+To get a loose coupling for the http get and post calls, our interface offers two public methods.
+The api call is triggered by moving the elements in the chain of event handlers. The configType is set variable and contains the names of the elements present in the chain.
+```
+  return {
+               api: getConfig(),
+               apiPost: postConfig()
+         }
+
+function getConfig() {
+              return $resource(
+                            'http://riddle-api.mybluemix.net/api/v1/config/:configType',{
+                              configType:'@configType'
+                            },{
+                              'getConfig':    {method: 'GET', isArray: true, cache: false}
+                            }
+              );
+            }
+
+            function postConfig() {
+              return $resource(
+                            'http://riddle-api.mybluemix.net/api/v1/config/:configType',{
+                              configType:'@configType'
+                            },{
+                              'postConfig':    {
+                                method: 'POST', isArray: true, cache:false,
+                                  headers: {
+                                      'content-type':'application/x-www-form-urlencoded'
+                                    }
+                              }
+                            }
+              );
+}
+```
 
 ## User Web Interface
 
