@@ -113,7 +113,7 @@ We use the AngularJs pattern for mvc to divide our application into three interc
 ![ui_](https://github.com/Event-Riddle/MenuCard/blob/master/img/seviceApiDB.png)
 
 ## detail/service.cDB.js
-um eine schnelere daten verarbeitung und statische variablen anbieten zu können wurde eine service schnittstelle implementiert. Die eine Browser interne Datenbank anbietet.
+In order to offer faster data processing and static variables, a service interface was implemented. That offers a browser internal database.
 `Cuisine/public/components/detail/service.cDB.js`
 
 The interface provides three public methods to separate view logic and database logic from each other.
@@ -126,7 +126,7 @@ The interface provides three public methods to separate view logic and database 
 ```
 
 ## detail/service.cDB.js
-um eine schnelere daten verarbeitung und statische variablen anbieten zu können wurde eine service schnittstelle implementiert. Die eine Browser interne Datenbank anbietet.
+In order to offer faster data processing and static variables, a service interface was implemented. That offers a browser internal database.
 ` Cuisine/public/components/detail/service.api.js`
 
 ## User Web Interface
