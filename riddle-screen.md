@@ -7,3 +7,5 @@ Riddle-screen includes all event handling components and is used to reduce unnec
 # Event-handling components
 
 ## Filter
+
+![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/filteEventHandler.png)
