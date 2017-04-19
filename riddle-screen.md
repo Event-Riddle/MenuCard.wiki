@@ -87,6 +87,7 @@ function startFilter(options, topic){
 }
 ```
 
+As soon as an event message arrives to the source topic that we are listening, we send it through our previously created filterinstance. The filter decides if the event should be published to the target topic or should be droped
 
 ```
     // Consumer
@@ -99,9 +100,7 @@ function startFilter(options, topic){
         ch.consume(sourceQ, function(msg) {
           if (msg !== null) {
             ch.ack(msg);
-         
             filtered = filter.filterEvent(JSON.parse(msg.content.toString()));
-
             if(filtered !== undefined && filtered){
               console.log('publish succeeded');
               console.log("publish event: " + JSON.stringify(filtered));
@@ -112,7 +111,7 @@ function startFilter(options, topic){
           }
         });
       }
-}
+    }
 ```
 
 
