@@ -37,29 +37,33 @@ httpserv = http.createServer(app).listen(appEnv.port, function() {
 });
 ```
 We have two api endpoints which are listenen to the post calls to activate and deactivate.
-
+/ativate activates our filter instans and passes the filter settings from the user interface.
+In addition, we pass to the filter our destination topic that we get from lucullus which is later needed from honeypot.
 ```
 // start filter
 app.post('/activate', function(req, res) {
-  console.log("i was activated");
-
   if(req.body !== undefined && Object.keys(req.body.filterinfo).length !=0){
-    console.log("request body: ");
-    console.log(req.body.filterinfo);
-
     var common_options = req.body.filterinfo;
-
     startFilter(common_options, req.body.topic);
   }else {
-    console.log("request body is empty");
-    console.log(req.body.filterinfo);
     res.end('filter was stoped - response 409 empty request body!');
     return false;
   }
-
   res.end('filter was activated - response 200 OK ');
 });
-``
+
+// init filter and honeypot
+function startFilter(options, topic){
+  console.log("filter started");
+  // create a new event filter
+  var filter = require(__dirname + '/filter/filter');
+  //stop anny active filters
+  stopFilter();
+  filter.init(options);
+  honeypot.init("filter", topic);
+  honeypot.connect('amqp://vvesrlkq:7cTOIc7-W2awpfANfNqHsFx7tMfocTds@white-swan.rmq.cloudamqp.com/vvesrlkq', filter);
+}
+```
 
 ### honeypot/honeypot.js
 
