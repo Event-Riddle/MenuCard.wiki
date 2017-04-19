@@ -36,8 +36,8 @@ httpserv = http.createServer(app).listen(appEnv.port, function() {
     console.log("server starting on " + appEnv.url);
 });
 ```
-We have two api endpoints which are listenen to the post calls to activate and deactivate.
-/ativate activates our filter instans and passes the filter settings from the user interface.
+We have two api endpoints which are listenen to the post calls to activate and deactivate our event handler chain.
+**/ativate** activates our filter instans and passes the filter settings from the user interface.
 In addition, we pass to the filter our destination topic that we get from lucullus which is later needed from honeypot.
 ```
 // start filter
@@ -51,6 +51,28 @@ app.post('/activate', function(req, res) {
   }
   res.end('filter was activated - response 200 OK ');
 });
+```
+**/stopfilter**  disconnects our filter from honeypot and cut the connection to the topic 
+
+```
+// deactivate filter
+app.post('/deactivate', function(req, res) {
+  var response = stopFilter();
+  if(response == false) res.end('filter is not activate - response 400 ');
+  res.end('filter was deactivated - response 200 OK ');
+});
+
+//stopFilter
+function stopFilter(){
+  return honeypot.disconnect();
+}
+```
+
+### honeypot/honeypot.js
+honeypot is our control unit to initialize a filter instance, set up the connection to the source and target topic and to also disconnect the connection
+```
+// connect honeypot
+var honeypot = require(__dirname + '/honeypot/honeypot');
 
 // init filter and honeypot
 function startFilter(options, topic){
@@ -65,7 +87,33 @@ function startFilter(options, topic){
 }
 ```
 
-### honeypot/honeypot.js
+
+```
+    // Consumer
+    function consumer(conn, filter) {
+      console.log("subscribe to " + sourceQ);
+      var ok = conn.createChannel(on_open);
+      function on_open(err, ch) {
+        if (err != null) bail(err);
+        ch.assertQueue(sourceQ, common_options);
+        ch.consume(sourceQ, function(msg) {
+          if (msg !== null) {
+            ch.ack(msg);
+         
+            filtered = filter.filterEvent(JSON.parse(msg.content.toString()));
+
+            if(filtered !== undefined && filtered){
+              console.log('publish succeeded');
+              console.log("publish event: " + JSON.stringify(filtered));
+              puber.sendToQueue(targetQ, new Buffer(JSON.stringify(filtered)));
+            }else {
+              console.log("event was excluded");
+            }
+          }
+        });
+      }
+}
+```
 
 
 ### filter/filter.js
