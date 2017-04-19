@@ -116,4 +116,6 @@ As soon as an event message arrives to the source topic that we are listening, w
 
 
 ### filter/filter.js
+
+Two types of filters were implemented. the first one is a range filter and the second one match case filter. Also it is possibility to include or exclude the incomming event messages. By including the matching filtering messages all other messages that do not match where excludet and vice versa
 ![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/filteEvent.png)
