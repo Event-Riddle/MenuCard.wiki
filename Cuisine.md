@@ -173,16 +173,27 @@ function getConfig() {
 ```
 ## /components/content/ctrl.js
 
-In this controller the http requests for activating and deactivating the filter are dealt with. Furthermore, the handler chain is set when the user interface is loaded.
-` Cuisine/public/components/content/ctrl.js`
+In this controller the http requests for activating and deactivating the filter are dealt with. 
+
 
 ```
   //API calls
-  var urlUser = 'http://riddle-api.mybluemix.net/api/v1/config/user';
+  
   var urlLuculus = 'http://lucullus.mybluemix.net/api/v1/start';
   var urlDeactivate = 'http://lucullus.mybluemix.net/api/v1/stop';
 ```
 
+Furthermore, the handler chain is set when the user interface is loaded.
+`Cuisine/public/components/content/ctrl.js`
+
+```
+var urlUser = 'http://riddle-api.mybluemix.net/api/v1/config/user';
+OUTPUT
+{"chain":[{"name":"filter","order":1},{"name":"correlator","order":3}],"toolbar":[{"name":"unique filter","order":4},{"name":"dedub","order":2}]}
+```
+**See also:**
+
+http://riddle-api.mybluemix.net/
 
 ## User Web Interface
 
