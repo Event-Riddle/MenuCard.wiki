@@ -115,6 +115,7 @@ We use the AngularJs pattern for mvc to divide our application into three interc
 
 ## detail/service.cDB.js
 In order to offer faster data processing and static variables, a service interface was implemented. That offers a browser internal database.
+
 `Cuisine/public/components/detail/service.cDB.js`
 
 The interface provides three public methods to separate view logic and database logic from each other.
@@ -128,6 +129,7 @@ The interface provides three public methods to separate view logic and database 
 
 ## detail/service.api.js
 In order to offer faster data processing and static variables, a service interface was implemented. That offers a browser internal database.
+
 ` Cuisine/public/components/detail/service.api.js`
 
 To get a loose coupling for the http get and post calls, our interface offers two public methods.
@@ -184,6 +186,7 @@ In this controller the http requests for activating and deactivating the filter 
 ```
 
 Furthermore, the handler chain is set when the user interface is loaded.
+
 `Cuisine/public/components/content/ctrl.js`
 
 ```
