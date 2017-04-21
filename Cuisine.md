@@ -189,7 +189,7 @@ Furthermore, the handler chain is set when the user interface is loaded.
 ```
 var urlUser = 'http://riddle-api.mybluemix.net/api/v1/config/user';
 ```
-**OUTPUT**
+This output shows how the event handlers are set in the toolbar and in the handler chain.
 ```
 {"chain":[{"name":"filter","order":1},{"name":"correlator","order":3}],"toolbar":[{"name":"unique filter","order":4},{"name":"dedub","order":2}]}
 ```
