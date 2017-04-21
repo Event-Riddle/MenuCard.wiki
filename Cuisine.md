@@ -131,7 +131,10 @@ In order to offer faster data processing and static variables, a service interfa
 ` Cuisine/public/components/detail/service.api.js`
 
 To get a loose coupling for the http get and post calls, our interface offers two public methods.
-The api call is triggered by moving the elements in the chain of event handlers. The configType is set variable and contains the names of the elements present in the chain. 
+The api call is triggered by moving the elements in the chain of event handlers and by configuring the individual elements.
+For example if you add or change the configuration of the filter, correlator and so on
+- The configType is set variable and contains the names of the elements present in the chain. 
+- The methods getConfig and postConfig can be used independently for which handler the data is required.
 
 **See also:**
 
