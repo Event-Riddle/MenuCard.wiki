@@ -133,7 +133,8 @@ In order to offer faster data processing and static variables, a service interfa
 To get a loose coupling for the http get and post calls, our interface offers two public methods.
 The api call is triggered by moving the elements in the chain of event handlers. The configType is set variable and contains the names of the elements present in the chain. 
 
-See also: 
+**See also: **
+
 http://riddle-api.mybluemix.net/
 
 ```
@@ -182,7 +183,7 @@ In this controller the http requests for activating and deactivating the filter 
 
 ## User Web Interface
 
-Check the UI:
+**Check the UI:**
 
 http://riddle.mybluemix.net/#/struct
 
