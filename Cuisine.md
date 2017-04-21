@@ -188,7 +188,9 @@ Furthermore, the handler chain is set when the user interface is loaded.
 
 ```
 var urlUser = 'http://riddle-api.mybluemix.net/api/v1/config/user';
-OUTPUT
+```
+**OUTPUT**
+```
 {"chain":[{"name":"filter","order":1},{"name":"correlator","order":3}],"toolbar":[{"name":"unique filter","order":4},{"name":"dedub","order":2}]}
 ```
 **See also:**
