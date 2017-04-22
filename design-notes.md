@@ -10,7 +10,13 @@ Cuisine is the user interface for Riddle and is written with AngularJS and NodeJ
 
 ## Lucullus - Control Unit
 
-Lucullus is the kitchen's cooker, the control unit, the brain. It coordinates the pipeline and sets the config for every Event-Handling component.
+Lucullus is the *brain* of `Riddle`. It coordinates the event-handling chain and the config for every Event-Handling component.
+
+**Components**
+
+**clacker/wiot:** Subscribes to the IBM Watson IoT gateway topic. It consumes and publishes all incomming events to the first event-handling component defined in the event-handling chain.
+
+**trigger/openwhisk:** Subscribes to the `lucullus` event queue, which contains all by the event chain handled events. Each incomming event on this cue triggers an action in OpenWhisk. 
 
 ### CookBook - API
 

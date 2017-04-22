@@ -6,7 +6,7 @@ Everything what Riddle serves you can find here.
   * [Riddle-Specific Links](Links)
   * [About](About)
 * Project
-  * Project Definition
+  * [Project Definition](project-definition)
   * Project Scenario
   * [Design Notes](design-notes)  
   * Microservices
