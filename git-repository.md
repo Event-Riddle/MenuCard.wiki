@@ -8,7 +8,7 @@ Version control software allows you to have "versions" of a project that display
 All repositories are listed in our Event-Riddle organization.
 Each component has its own repository and thus its own cosmos.
 
-https://github.com/orgs/Event-Riddle/dashboard
+https://github.com/orgs/Event-Riddle
 
 ## Repositories
 ### Thats the project cookbook 
