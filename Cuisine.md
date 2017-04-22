@@ -229,13 +229,13 @@ var ws = 'ws://lucullus.mybluemix.net/count';
 ```
 **See also:**
 
-http://riddle-api.mybluemix.net/
+**link:** http://riddle-api.mybluemix.net/
 
 ## User Web Interface
 
 **Check the UI:**
 
-http://riddle.mybluemix.net/#/struct
+**link:** http://riddle.mybluemix.net/#/struct
 
 
 
