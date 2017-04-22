@@ -21,7 +21,7 @@ library and add it to your css folder.
 Comming soon!
 
 To show the incoming events we gonna use [CanvasJS](http://canvasjs.com/). 
-With CanvasJs and the connection via websockets to the luculus we make responsive charts which run across devices.
+With CanvasJs and the connection via websockets to luculus and services, we make responsive charts which run across devices.
 
 # Structure
 
@@ -174,8 +174,8 @@ function getConfig() {
 }
 ```
 ## /components/content/ctrl.js
-
-In this controller the http requests for activating and deactivating the filter are dealt with. 
+### activate and deactivate of chain
+In this controller the http requests for activating and deactivating the chain are dealt with. 
 
 
 ```
@@ -195,6 +195,37 @@ var urlUser = 'http://riddle-api.mybluemix.net/api/v1/config/user';
 This output shows how the event handlers are set in the toolbar and in the handler chain.
 ```
 {"chain":[{"name":"filter","order":1},{"name":"correlator","order":3}],"toolbar":[{"name":"unique filter","order":4},{"name":"dedub","order":2}]}
+```
+### WebSockets
+The WebSocket specification specifies an API that creates socket connections between a Web browser and a server. In short, there is a persistent connection between the client and the server and both parties can start sending data at any time.
+We have used websockets to show all the events that are coming from the iot gateway and which are triggered in openwhisk
+```
+var ws = 'ws://lucullus.mybluemix.net/count';
+       ws = new WebSocket(ws);
+
+       ws.onopen = function (e) {
+         console.log("onopen:", arguments);
+       };
+
+       ws.onclose = function (e) {
+         console.log("onclose:", arguments);
+       };
+
+       ws.onmessage = function (e) {
+
+         var data = JSON.parse(e.data);
+      
+           $rootScope.$apply(function() {
+             cont.gateWay = data['count_in'];
+             cont.opw = data['count_out'];
+          });
+       };
+
+       ws.onerror = function (e) {
+         console.log(e);
+         console.log("onerror:", arguments);
+       };
+
 ```
 **See also:**
 
