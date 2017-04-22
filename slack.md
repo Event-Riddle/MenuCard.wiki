@@ -8,4 +8,4 @@ For our project organization we used [slack](https://slack.com/is) which offers 
 
 # ZenHub
 
-[ZenHub](https://www.zenhub.com/) was our ticket system for project-progress-tickets, issue-tickets, project management and documentation
+[ZenHub](https://www.zenhub.com/) which is a plugin for github was our ticket system for project-progress-tickets, issue-tickets, project management and documentation.
