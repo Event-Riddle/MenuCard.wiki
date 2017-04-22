@@ -1,18 +1,20 @@
 ## Welcome to the Riddle Menu Card!
 
-Everything what Riddle serves you can find here. 
+Everything what Riddle serves you can find here.
 * General
   * [How to use this wiki](howto)
   * [Riddle-Specific Links](Links)
   * [About](About)
 * Project
   * Project Definition
+  * Project Scenario
   * [Design Notes](design-notes)  
   * Microservices
     * [Cuisine](Cuisine)
     * Lucullus
     * [Riddle-API](riddle-api)
-    * [Riddle-Screen](riddle-screen)
+    * [Filter](riddle-screen)
+    * Correlator
     * Honey-Pot
   * Development
     * [CI/CD Pipeline](Concourse)
