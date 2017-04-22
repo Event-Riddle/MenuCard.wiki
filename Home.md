@@ -17,7 +17,7 @@ Everything what Riddle serves you can find here.
   * Development
     * [CI/CD Pipeline](Concourse)
     * [Git-Repository](git-repository)
-    * [Slack & Zenhub](slack)
+    * [Slack & ZenHub](slack)
   * Protocar
     * [Introduction](Protocar-Intro)  
     * Methodics
