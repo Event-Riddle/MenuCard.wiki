@@ -140,7 +140,7 @@ For example if you add or change the configuration of the filter, correlator and
 
 **See also:**
 
-http://riddle-api.mybluemix.net/
+**Link:** http://riddle-api.mybluemix.net/
 
 ```
   return {
@@ -229,13 +229,13 @@ var ws = 'ws://lucullus.mybluemix.net/count';
 ```
 **See also:**
 
-**link:** http://riddle-api.mybluemix.net/
+**Link:** http://riddle-api.mybluemix.net/
 
 ## User Web Interface
 
 **Check the UI:**
 
-**link:** http://riddle.mybluemix.net/#/struct
+**Link:** http://riddle.mybluemix.net/#/struct
 
 
 
