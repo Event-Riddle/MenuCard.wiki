@@ -1,0 +1,1 @@
+The Protocar is representing the costumer-side in this project. The major-goal is to build up a prototypical vehicle which contains different unit-systems in a modulary-connection to each other.
