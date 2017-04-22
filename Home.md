@@ -13,11 +13,11 @@ Everything what Riddle serves you can find here.
     * Lucullus
     * [Riddle-API](riddle-api)
     * [Riddle-Screen](riddle-screen)
-    * Honey-Pot
+    * [Honey-Pot](honey-pot)
   * Development
     * [CI/CD Pipeline](Concourse)
-    * Git-Repository
-    * Slack
+    * [Git-Repository](git-repository)
+    * [Slack](slack)
   * Protocar
     * [Introduction](Protocar-Intro)  
     * Methodics
