@@ -1,4 +1,4 @@
-_Author: Charalampos Georgiadis (Software Engineer @ axregio3)
+Author: Charalampos Georgiadis (Software Engineer @ axregio3)
 
 Cuisine is mainly concerned with the construction of the Ui.
 
