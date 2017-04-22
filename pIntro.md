@@ -1,1 +1,13 @@
-The Protocar is representing the costumer-side in this project. The major-goal is to build up a prototypical vehicle which contains different unit-systems in a modulary-connection to each other.
+The Protocar is representing the costumer-side in this project. 
+
+Nowadays many cars (customer-product) are smart-powered and brings e.g. entertainment-service and connectivity-service to the driver to make driving comfortable. Therefore this customer-driven services are selling arguments for many manufactors.
+At the other side manufactors like Ford Motor Company brings advanced features to their costumers. Ford-Customers who have compatible smart-cars can manually access to telemetry-data from the Board-Computer / ECU (Electronic Control Unit) 
+of their own car. The optained telemetry-data can be **manually** uploaded over the Ford-Webside to check the carhealth and get a service appointment for maintenance or repair if necessary[1].
+
+What if all telemetry-data would be fully uploaded automaticly in realtime and process data only if event-/state-criteria is fulfilled? In due consideration of processing the necessary data cost-reducing can be result for car-manufactor and customer (driver) e.g. preventive steps to avoid engine-failures.
+An other question is if a failsafe-system can avoid/predict failures and injuries before happens e.g. stopping car with autopilot-malfunction (Client) via observer-instance (Server).
+ 
+The major-goal in this section is to build up a prototypical vehicle which contains different unit-systems in a modulary-connection to each other. Telemetry-Data will be sent over an iot-interface to the IBM IoT-Gateway-Service. After processing/filtering telemetry-data in Luculus specific actions will be triggered in OpenWisk therefore this actions will triggering specific actions in/on the protocar.
+
+The Protocar-Main-Unit (=ECU) and the Protocar-Stabilization-Unit are fully indipented to eachother.
+While the ECU is continuously connected to the iot-gateway the Stabilization-Unit is awaiting incoming commands in idle-mode. 
