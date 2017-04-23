@@ -849,3 +849,134 @@ void loop() {
   //  releaseLock();
 }
 ```
+
+# Stabilization-Unit (RaspberryPi 3 - Device B)
+
+rangehood.php (default-path: /var/www/html)
+
+```
+<?php
+$initPos = 0;
+//Pin als Ausgang definieren
+//RED-LED
+$val = trim(@shell_exec("gpio mode 25 out"));
+//GREEN-LED
+$val = trim(@shell_exec("gpio mode 28 out"));
+//BLUE-LED
+$val = trim(@shell_exec("gpio mode 29 out"));
+//Switcher
+$val = trim(@shell_exec("gpio mode 21 out"));
+//MOTOR
+$val = trim(@shell_exec("gpio mode 22 out"));
+$val = trim(@shell_exec("gpio write 22 1"));
+
+$val = trim(@shell_exec("gpio write 28 1"));
+
+if(isset($_GET['mode'])) {
+
+   //level-up
+   if($_GET['mode'] == 'on') {
+     if($initPos==0){
+      $val = trim(@shell_exec("gpio write 29 0"));
+      $val = trim(@shell_exec("gpio write 25 1"));
+      for($i=0;$i<6;$i++){
+       echo 'up';
+       $val = trim(@shell_exec("gpio write 22 0"));
+       $val = trim(@shell_exec("gpio write 21 0"));
+       sleep(1); 
+      }
+      $initPos = 1;
+      $val = trim(@shell_exec("gpio write 21 1"));
+      $val = trim(@shell_exec("gpio write 22 1"));
+      $val = trim(@shell_exec("gpio write 25 0"));
+      }else{
+        $val = trim(@shell_exec("gpio write 25 1"));
+        sleep(0.2);
+        $val = trim(@shell_exec("gpio write 25 0"));
+        sleep(0.2);
+        $val = trim(@shell_exec("gpio write 25 1"));
+        sleep(0.2);
+        $val = trim(@shell_exec("gpio write 25 0"));
+        sleep(0.2);
+      }
+      
+   //level-down
+   }elseif($_GET['mode'] == 'off') {
+      $val = trim(@shell_exec("gpio write 29 0"));
+      $val = trim(@shell_exec("gpio write 28 1"));
+      for($i=0;$i<6;$i++){
+       echo 'down';
+       $val = trim(@shell_exec("gpio write 22 0"));
+       $val = trim(@shell_exec("gpio write 21 1"));
+       sleep(1);
+      }
+      $val = trim(@shell_exec("gpio write 21 1"));
+      $val = trim(@shell_exec("gpio write 22 1"));
+      $val = trim(@shell_exec("gpio write 28 0"));
+    
+    //init
+    }elseif($_GET['mode'] == 'hucum'){
+      //echo shell_exec("sudo python /var/www/html/blub.py");
+      $val = trim(@shell_exec("gpio write 29 1"));
+            
+      for($i=0;$i<6;$i++){
+       echo 'up';
+       $val = trim(@shell_exec("gpio write 22 0"));
+       $val = trim(@shell_exec("gpio write 21 0"));
+       sleep(1);
+      }
+      for($i=0;$i<6;$i++){
+       echo 'down';
+       $val = trim(@shell_exec("gpio write 22 0"));
+       $val = trim(@shell_exec("gpio write 21 1"));
+       sleep(1);
+      }
+      $val = trim(@shell_exec("gpio write 21 1"));
+      $val = trim(@shell_exec("gpio write 22 1"));
+   }
+   $initPos = 0; 
+   $val = trim(@shell_exec("gpio write 29 1")); 
+}
+?>
+
+<span style="font-size:2.0em">
+  <h3>Protocar<br> Stabilization-Unit V0.1</h3>
+  <br>
+  ready...
+  <br>
+
+  <br>
+  <a href="<?php print($_SERVER['PHP_SELF']); ?>?mode=on">Stabiliation-Mode on</a>
+  <br>
+  <a href="<?php print($_SERVER['PHP_SELF']); ?>?mode=off">Stablization-Mode off</a>
+  <br>
+  <a href="<?php $loc = print($_SERVER['PHP_SELF']); echo $loc+'\?mode=init\&state='+$initPos; ?>">Init</a>	
+</span>
+``` 
+
+
+stab_unit_v1.py
+
+```
+import RPi.GPIO as GPIO
+import time
+
+GPIO.setmode(GPIO.BCM)
+GPIO.setup(5, GPIO.OUT)
+GPIO.setup(6, GPIO.OUT)
+time.sleep(1)
+
+try:
+    while True:
+        #down
+        #GPIO.output(5, 1)
+        #GPIO.output(6, 0)
+        #time.sleep(5)
+        #up
+        GPIO.output(5, 1)
+        GPIO.output(6, 0)
+        #time.sleep(5)
+
+except KeyboardInterrupt:
+    GPIO.cleanup()
+```
