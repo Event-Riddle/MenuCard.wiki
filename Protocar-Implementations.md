@@ -1259,3 +1259,8 @@ try:
 except KeyboardInterrupt:
     GPIO.cleanup()
 ```
+
+
+
+***
+_Author: Öznur Öner (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)_
