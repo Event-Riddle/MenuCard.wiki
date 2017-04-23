@@ -41,7 +41,7 @@ Figure 4: Triggering-Unit (Arduino Uno)
 
 ***
 
-# The Stabilization-Unit (Raspberyy Pi 3 - Module B)
+# The Stabilization-Unit (Raspberry Pi 3 - Module B)
 
 ### protocar/pc_f_devB.fzz
 ![fritzing5](https://github.com/Event-Riddle/MenuCard/blob/master/img/fritzing/pc_f_devB.png)
