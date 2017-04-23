@@ -117,5 +117,5 @@ As soon as an event message arrives to the source topic that we are listening, w
 
 ### filter/filter.js
 
-Two types of filters were implemented. the first one is a range filter and the second one match case filter. Also it is possibility to include or exclude the incomming event messages. Depending on what was set in the filter configuration includes the logic when an event is passed or not. For example if in the fitler config is set **exclude** the messages that do not match will be passed and the message that match will be droped. If the filter confit is set **include**, the messages thet are not matched where droped and the message that match will be passed.
+Two types of filters were implemented. The first one is a range filter, the second one is a match case filter. It is also possibility to include or exclude the incomming event messages. Depending on what was set in the filter configuration includes the logic when an event is passed or not. For example if in the fitler config is set **exclude** the messages that do not match will be passed and the message that match will be droped. If the filter confit is set **include**, the messages thet are not matched where droped and the message that match will be passed.
 ![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/filter.png)
