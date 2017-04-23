@@ -7,7 +7,7 @@
   * [Riddle-Specific Links](Links)
 * Project
   * [Project Definition](project-definition)
-  * [Project Scenario](Protocar-introduction)
+  * [Project Scenario](project-scenario)
   * [Design Notes](design-notes)  
   * Microservices
     * [Cuisine](Cuisine)
