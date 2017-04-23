@@ -6,4 +6,4 @@ Module A and B doesnt inact with eachother or repectively indipendent to eachoth
 
 Figure 1: Common-Architecture of Riddle
 
-The modules contains sub-ecosystems. For more information read [Hardware-Architecture](Protocar-Architure)
+The modules contains sub-ecosystems. For more information read [Hardware-Architecture](Protocar-Architecture)
