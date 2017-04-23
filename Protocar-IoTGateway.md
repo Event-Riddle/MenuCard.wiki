@@ -17,13 +17,14 @@ The following steps are only a recommendation. There are many options to customi
 **the incoming data must have a unique key to identify and use it in a card! `{key:value}` with e.g. `{speed:100}`**
 
 - click on `+ new dataset` and set up (example with {speed:100}):
--- `event-type: input`
--- `property: speed`
--- `name: Speedometer`
--- `typ: integer'
--- `min: 0`
--- `max: 320`
-
+    ```  
+    event-type: input
+    property: speed
+    name: Speedometer
+    typ: integer
+    min: 0
+    max: 320
+    ```
 - select the final visualization and size
 - set the color and save
 
