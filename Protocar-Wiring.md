@@ -46,3 +46,7 @@ Figure 4: Triggering-Unit (Arduino Uno)
 ### protocar/pc_f_devB.fzz
 ![fritzing5](https://github.com/Event-Riddle/MenuCard/blob/master/img/fritzing/pc_f_devB.png)
 Figure 5: Stablilization-Unit (RPi3-Device B)
+
+
+***
+_Author: Öznur Öner (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)_
