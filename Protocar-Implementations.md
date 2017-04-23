@@ -1,5 +1,7 @@
 # Main-Unit (Arduino Mega 2560)
 
+main_unit_v3_final.ino
+
 ```
 //Main-Measurement-Unit V3
 //by Oeznur Oener (2017-04-17)
@@ -527,5 +529,323 @@ void loop(void) {
   while (true) {
     sensAction.check();
   }
+}
+```
+
+# RPM-Unit (Arduino Uno)
+
+rpm_unit_v3_final.ino
+
+```
+//RPM-Measurement-Unit V3
+//by Oeznur Oener (2017-04-17)
+#include <TimedAction.h>
+#include <MultiFuncShield.h>
+int sensorValue =  0;  // variable to  store  the value  coming  from  the sensor
+int LASER = 9; //pin of laser
+int SENSOR  =  A5; //pin of photoresistor
+int start; //Time-Value
+int stepper = 0; //Counter
+
+void setup() {
+  Timer1.initialize();
+  MFS.initialize(&Timer1);    // initialize multi-function shield library
+  MFS.write("init");
+  delay(5000);
+  Serial.begin(57600);
+  pinMode(SENSOR, INPUT);
+  digitalWrite(LASER,  LOW);
+  MFS.write("LAS1");
+  delay(2000);
+  pinMode(LASER, OUTPUT); //init laser
+  MFS.writeLeds(LED_2, ON);
+  MFS.write("OUT1");
+  delay(2000);
+  //MFS.beep();
+  MFS.write("3---");
+  delay(1000);
+  //MFS.beep();
+  MFS.write("2--");
+  delay(1000);
+  //MFS.beep();
+  MFS.write("1-");
+  delay(1000);
+  //MFS.beep();
+  MFS.write("0");
+  delay(1000);
+  //MFS.beep();
+  delay(500);
+  //MFS.beep();
+  delay(200);
+  //MFS.beep();
+  delay(200);
+  MFS.beep();
+  delay(100);
+  MFS.write(" 0");
+  delay(100);
+  MFS.write("  0");
+  delay(100);
+  start = millis() / 1000;
+}
+TimedAction counterAction = TimedAction(1, counter);
+void counter(int sensorValue) {
+  //Serial.println(sensorValue);
+  if (sensorValue < 200) {
+    MFS.writeLeds(LED_3, ON);
+    stepper += 1;
+    delay(10);
+    MFS.writeLeds(LED_3, OFF);
+  }
+}
+void loop() {
+  counter(analogRead(SENSOR));
+  if (millis() / 1000 - start == 2) {
+    start = millis() / 1000; //set new starttime
+    stepper = stepper * 30;
+    if (stepper <= 9999) {
+      MFS.write((int)stepper);
+    } else {
+      MFS.write("9999");
+    }
+    //Serial.println(analogRead(SENSOR));
+    Serial.println(stepper);
+    //Serial.println("\"filter-speed\" : \"" + String(stepper) + "\"");
+    stepper = 0; //reset counter
+  }
+}
+```
+
+# Triggering-Unit(Arduino Uno)
+
+triggering_unit_v1_final.ino
+
+```
+//Tigger-Unit V1
+//by Oeznur Oener (2017-04-17)
+#include <SPI.h>
+#include <MFRC522.h>
+
+#include <Wire.h>
+#include <LiquidCrystal_I2C.h>
+
+#define PRESSURECHIP A0//Airbag-System
+#define COMPRESS1 5
+#define COMPRESS2 4
+#define MOTOR1 3
+//#define MOTOR2
+#define AIRLOCK 2//Airbag-System
+#define SS_PIN 10
+#define RST_PIN 9
+MFRC522 mfrc522(SS_PIN, RST_PIN);
+LiquidCrystal_I2C lcd(0x27, 2, 1, 0, 4, 5, 6, 7, 3, POSITIVE);  // Set the LCD I2C address
+
+void mon(String text) {
+  /*trivial function to code faster
+    These function is only for monitoring
+  */
+  Serial.println(text);
+}
+
+//###########################################################################################################
+//  State-Section (Enums)
+//###########################################################################################################
+enum BaseState {OFF, ON};
+BaseState airlock = OFF;
+BaseState compressor = OFF;
+BaseState fan = OFF;
+
+int counterComp = 0;
+int current;
+int pressMax = 0;
+int iteration = 5;
+
+//###########################################################################################################
+//  Modul-Initialize-Section
+//###########################################################################################################
+int measurePressureMax() {
+  digitalWrite(AIRLOCK, HIGH);
+  current = millis() / 1000;
+  
+  while (millis() / 1000 - current < 30) {
+    led(6);
+    mon((String)analogRead(PRESSURECHIP));
+    lcd.setCursor(0, 0); //Start at character 4 on line 0
+    lcd.print(analogRead(PRESSURECHIP));
+    pressMax = (pressMax + analogRead(PRESSURECHIP)) / 2;
+    digitalWrite(COMPRESS1, HIGH);
+  }
+
+  digitalWrite(COMPRESS1, LOW);
+  digitalWrite(AIRLOCK, LOW);
+  Serial.println("AVR-Pressure:");
+  Serial.print(pressMax);
+  Serial.println("\nCurrent-Pressure:");
+  Serial.print(analogRead(PRESSURECHIP));
+  lcd.setCursor(0, 1); //Start at character 4 on line 0
+  lcd.print("PressMax:"+(int)pressMax);
+  delay(5000);
+}
+
+void lcdInit() {
+  for (int i = 0; i < 3; i++)
+  {
+    lcd.backlight();
+    delay(250);
+    lcd.noBacklight();
+    delay(250);
+  }
+  lcd.backlight(); // finish with backlight on
+  lcd.setCursor(0, 0); //Start at character 4 on line 0
+  lcd.print("Initializing...");
+  lcd.setCursor(0, 1);
+  lcd.print("Trigger-System");
+  delay(1000);
+  lcd.clear();
+}
+void initModules() {
+  //Inputs
+  lcd.begin(16, 2);
+  lcdInit();
+  pinMode(PRESSURECHIP, INPUT);
+  mon("LOG: INPUTS ok");
+  //Outputs
+  pinMode(AIRLOCK, OUTPUT);
+  pinMode(MOTOR1, OUTPUT);
+  //pinMode(MOTOR2, OUTPUT);
+  pinMode(COMPRESS1, OUTPUT);
+  pinMode(COMPRESS2, OUTPUT);
+  digitalWrite(COMPRESS1, LOW); //Toggle 1.Compressor off
+  digitalWrite(COMPRESS2, LOW); //Toggle 1.Compressor off
+  digitalWrite(AIRLOCK, LOW); //Toggle AIRLOCK off
+  digitalWrite(MOTOR1, HIGH); //Toggle 1.Compressor off
+  measurePressureMax();
+
+  mon("LOG: OUTPUTS ok");
+  mon("LOG: MODUL-INIT done!");
+}
+
+//###########################################################################################################
+//  Compressor-Section
+//###########################################################################################################
+void initCompressor() {
+  lcd.clear();
+  lcd.write("StartComp");
+  mon("LOG: COMPRESSOR-INIT started");
+  digitalWrite(AIRLOCK, HIGH);
+  while (analogRead(PRESSURECHIP) <= pressMax) {
+    lcd.setCursor(0, 1); //Start at character 4 on line 0
+    lcd.print(analogRead(PRESSURECHIP));
+    mon(String(analogRead(PRESSURECHIP))); //debug
+    digitalWrite(COMPRESS1, HIGH);
+    led(8);
+  }
+  mon("LOG: COMPRESSOR off");
+  digitalWrite(COMPRESS1, LOW);
+  delay(2000);
+  mon("LOG: AIRLOCK off");
+  //digitalWrite(AIRLOCK, LOW);
+  mon("LOG: COMPRESSOR-INIT done");
+  lcd.clear();
+}
+void releaseLock() {
+  lcd.clear();
+  lcd.write("Airlock off");
+  led(7);
+  airlock = OFF;
+  compressor = OFF;
+  digitalWrite(AIRLOCK, LOW);
+  counterComp = 0;
+  mon("LOG: AIRLOCK released");
+  delay(1000);
+  lcd.clear();
+}
+
+void startCompressor() {
+  lcd.clear();
+  lcd.write("StartComp");
+  mon("LOG: COMPRESSOR started");
+  digitalWrite(AIRLOCK, HIGH);
+  airlock = ON;
+  compressor = ON;
+  do {
+    mon(String(analogRead(PRESSURECHIP)));
+    led(8);
+    digitalWrite(AIRLOCK, HIGH);
+    digitalWrite(COMPRESS1, HIGH);
+  } while (analogRead(PRESSURECHIP) <= pressMax);
+  digitalWrite(COMPRESS1, LOW);
+  //counterComp++;
+  mon("LOG: COMPRESSOR flip-flop / AIRLOCK on");
+  lcd.clear();
+}
+
+void setup() {
+  Serial.begin(9600);
+  SPI.begin();
+  mfrc522.PCD_Init();
+  pinMode (6, OUTPUT); // Der Pin 2 ist jetzt ein Ausgang (Hier wird eine LED angeschlossen)
+  pinMode (7, OUTPUT); // Der Pin 2 ist jetzt ein Ausgang (Hier wird eine LED angeschlossen)
+  pinMode (8, OUTPUT); // Der Pin 2 ist jetzt ein Ausgang (Hier wird eine LED angeschlossen)
+  initModules();
+}
+#include <TimedAction.h> //use if you want approach Software-Multithreading
+
+TimedAction compressorAction = TimedAction(1000, startCompressor);
+TimedAction releaseLockAction = TimedAction(1000, releaseLock);
+void led(int led) {
+  digitalWrite (led, HIGH);
+  delay (50);
+  digitalWrite (led, LOW);
+  delay (50);
+}
+
+void led(int led, int sleep) {
+  digitalWrite (led, HIGH);
+  delay (sleep);
+  digitalWrite (led, LOW);
+}
+
+void startFan() {
+  led(8);
+  digitalWrite(MOTOR1, LOW);
+  delay(3000);
+  led(8);
+  digitalWrite(MOTOR1, HIGH);
+}
+
+void lcdIdle() {
+  lcd.setCursor(0, 0); //Start at character 4 on line 0
+  lcd.print("idle...");
+}
+void loop() {
+  if ( ! mfrc522.PICC_IsNewCardPresent()) {
+    lcdIdle();
+    return;
+  }
+  if ( ! mfrc522.PICC_ReadCardSerial()) {
+    lcdIdle();
+    return;
+  }
+  long code = 0;
+  for (byte i = 0; i < mfrc522.uid.size; i++)
+  {
+    code = ((code + mfrc522.uid.uidByte[i]) * 10);
+  }
+  mon("Die RPID lautet:");
+
+  mon((String)code);
+  switch (code) {
+    case 108940680: initCompressor(); break; //black gear
+    case 61941590: releaseLock(); break; //grey gear
+    case 192939580: compressorAction.check();  break; //white gear
+    case 265798580:  startFan(); break; //yellow gear
+    default: break;
+  }
+  //  while (counterComp < iteration ) {
+  //    //startCompressor();
+  //    counterComp++;
+  //
+  //  };
+  //  releaseLock();
 }
 ```
