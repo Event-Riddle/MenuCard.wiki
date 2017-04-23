@@ -1,7 +1,17 @@
 [< back](https://github.com/Event-Riddle/MenuCard/wiki)
 
 # Prepare IoT-Client (RaspberryPi Device A)
+## Add Device to Watson IoT
+To connect you Raspberry Pi with IBM Bluemix you have to set up 
+
+1. Add IBM Bluemix IoT-Gateway
+2. Create Devices in IoT-Gateway (virtual instance of your Photon)
+-> Save your Device-API-Key!!!! If lost you have to delete and create a device again!
+
+Futher information can be found in this [IBM Tutorial](https://developer.ibm.com/recipes/tutorials/how-to-register-gateways-in-ibm-watson-iot-platform/)
+
 ## Install ibmiotf-library
+
 ## Add iot-credentials on local-machine
 
 You have to add your connection-settings from watson iot to your machine. Open your favorite editor (vim, nano etc.) and create a cfg-file in a path you like.
