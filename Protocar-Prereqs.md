@@ -88,3 +88,7 @@ There are to many different types of isp-router to explain the right step.
 - Electronic-foundations and using a voltagemeter is highly recommanded!!! 
 - if setup is modular then all units have to be gounded at a same point (1 same GND for all)
 - avoid mixing and handling high-voltages! **RISK OF INJURIES AND DEATHS**
+
+
+***
+_Author: Öznur Öner (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)_
