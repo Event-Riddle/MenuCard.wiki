@@ -7,3 +7,7 @@ Figure1: Modules and Components
 
 ![arch3](https://github.com/Event-Riddle/MenuCard/blob/master/img/arch/arch_z3.png)
 Figure2: Units and Components
+
+
+***
+_Author: Öznur Öner (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)_
