@@ -124,7 +124,7 @@ It is also possibility to include or exclude the incomming event messages. Depen
 If the filter confit is set **include**, the messages thet are not matched where droped and the message that match will be passed.
 
 ## initialisation
-![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/initScreen.png)
+![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/initScreen2.png)
 ## message handling
 ![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/filteringScreen.png)
 ## filtering logic
