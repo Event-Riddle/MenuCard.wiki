@@ -5,7 +5,7 @@
 5. [Stabilization-Unit (RPi Device B)](#stabilization-unit)
 
 # Main Unit 
-## (on Arduino Mega 2560)
+(on Arduino Mega 2560)
 
 main_unit_v3_final.ino
 
@@ -540,7 +540,7 @@ void loop(void) {
 ```
 
 # RPM-Unit 
-##(on Arduino Uno)
+(on Arduino Uno)
 
 rpm_unit_v3_final.ino
 
@@ -860,7 +860,7 @@ void loop() {
 ```
 
 # IoT-Client 
-## (on RaspberryPi 3 - Device A)
+(on RaspberryPi 3 - Device A)
 
 ioT_client_full_s1mk1_final.py
 
@@ -1111,7 +1111,7 @@ if __name__ == '__main__':
 ```
 
 # Stabilization-Unit 
-## (on RaspberryPi 3 - Device B)
+(on RaspberryPi 3 - Device B)
 
 rangehood.php (default-path: /var/www/html)
 
