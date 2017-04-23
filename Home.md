@@ -7,7 +7,7 @@
   * [Riddle-Specific Links](Links)
 * Project
   * [Project Definition](project-definition)
-  * [Project Scenario](project-scenario)
+  * [Project Scenario](Protocar-in-Ecosystem)
   * [Design Notes](design-notes)  
   * Microservices
     * [Cuisine](Cuisine)
@@ -17,19 +17,17 @@
       * [Riddle-Screen](riddle-screen)
       * [Riddle-Correlator](correlator)
   * Third-Party Services
-    * [Watson IoT]()
+    * [Watson IoT](Protocar-IoTGateway)
     * [Honey-Pot](honey-pot)
   * Development
     * [CI/CD Pipeline](Concourse)
     * [Git-Repository](git-repository)
     * [Slack & ZenHub](slack)
-  * Protocar
-    * [Introduction](Protocar-Intro)  
+  * Protocar  
     * Methodics
         * [Ecosystem](Protocar-in-Ecosystem)
         * [Hardware-Architecture](Protocar-Architecture)
         * [Hard-/Software-Prerequisites](Protocar-Prereqs)
-        * [Setup - IBM Iot Gateway](Protocar-IoTGateway)
         * [Wiring/Fritzing](Protocar-Wiring)
         * [Implementations](Protocar-Implementations)
     * [Protocar-Gallary](Protocar-Gallary)
