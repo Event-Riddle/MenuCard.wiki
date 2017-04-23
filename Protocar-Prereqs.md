@@ -11,9 +11,9 @@ To connect you Raspberry Pi with IBM Bluemix you have to set up
 Futher information can be found in this [IBM Tutorial](https://developer.ibm.com/recipes/tutorials/how-to-register-gateways-in-ibm-watson-iot-platform/)
 
 ## Install ibmiotf-library
+The current library for RPi can downloaded from [here](https://pypi.python.org/pypi/ibmiotf)
 
 ## Add iot-credentials on local-machine
-
 You have to add your connection-settings from watson iot to your machine. Open your favorite editor (vim, nano etc.) and create a cfg-file in a path you like.
 
 device.cfg
