@@ -62,3 +62,7 @@
 Info: After short-circuit nodeMCU V3 LoLin + OLED-Display and Arduino Pro Mini were replaced by 2 Arduino Uno's with 1602-LCD
 ![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s2mk2.jpg)
 ***
+
+
+***
+_Author: Öznur Öner (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)_
