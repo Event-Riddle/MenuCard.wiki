@@ -1,4 +1,4 @@
-Author: Charalampos Georgiadis (Software Engineer @ axregio3)
+**Author:** Charalampos Georgiadis (Software Engineer @ axregio3)
 
 # Slack
 

@@ -1,4 +1,5 @@
-Author: Charalampos Georgiadis (Software Engineer @ axregio3)
+- **Author:** Charalampos Georgiadis (Software Engineer @ axregio3)
+- **Git:** https://github.com/Event-Riddle/Cuisine
 
 Cuisine is mainly concerned with the construction of the Ui.
 
@@ -18,9 +19,8 @@ We use Bootstrap for the styling of the UI. To add Bootstrap to your project you
 library and add it to your css folder.
 
 ## CanvasJS
-Comming soon!
 
-To show the incoming events we gonna use [CanvasJS](http://canvasjs.com/). 
+To show the incoming events we use [CanvasJS](http://canvasjs.com/). 
 With CanvasJs and the connection via websockets to luculus and services, we make responsive charts which run across devices.
 
 # Structure
@@ -196,9 +196,32 @@ This output shows how the event handlers are set in the toolbar and in the handl
 ```
 {"chain":[{"name":"filter","order":1},{"name":"correlator","order":3}],"toolbar":[{"name":"unique filter","order":4},{"name":"dedub","order":2}]}
 ```
+### CanvasJS
+We use canvasJsTo display all incoming and outgoing events and to actively participate the user.
+
+```
+        cont.dps = [
+          { label: "GateWay",  y: 1  },
+          { label: "OpenWhisk", y: 1  },
+        ];
+
+        //canvasJS
+        var chart = new CanvasJS.Chart("chartContainer", {
+          theme: 'theme2',
+          animationEnabled: false,   // change to true
+          data: [
+          {
+            // Change type to "bar", "area", "spline", "pie",etc.
+            type: "column",
+            dataPoints: cont.dps
+          }
+          ]
+        });
+      chart.render();
+```
 ### WebSockets
 The WebSocket specification specifies an API that creates socket connections between a Web browser and a server. In short, there is a persistent connection between the client and the server and both parties can start sending data at any time.
-We have used websockets to show all the events that are coming from the iot gateway and which are triggered in openwhisk
+We have used websockets to show all the events that are coming from the iot gateway and which are triggered in openwhisk.
 ```
 var ws = 'ws://lucullus.mybluemix.net/count';
        ws = new WebSocket(ws);
@@ -218,6 +241,10 @@ var ws = 'ws://lucullus.mybluemix.net/count';
            $rootScope.$apply(function() {
              cont.gateWay = data['count_in'];
              cont.opw = data['count_out'];
+             cont.dps[0] = { label: "GateWay",  y: cont.gateWay  };
+             cont.dps[1] = { label: "OpenWhisk", y: cont.opw  };
+            //update Chart
+            chart.render();
           });
        };
 

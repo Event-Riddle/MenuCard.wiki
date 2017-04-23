@@ -1,13 +1,14 @@
 ## Welcome to the Riddle Wiki!
+![logo](https://github.com/Event-Riddle/MenuCard/blob/master/img/riddle_logo.png)
 
 * General
   * [About](About)
   * [How to use this wiki](howto)
   * [Riddle-Specific Links](Links)
-  * [Allocation of Responsibilities](tasking)
+  * [Tasking](tasking)
 * Project
   * [Project Definition](project-definition)
-  * Project Scenario
+  * [Project Scenario](project-scenario)
   * [Design Notes](design-notes)  
   * Microservices
     * [Cuisine](Cuisine)
@@ -26,14 +27,11 @@
   * Protocar
     * [Introduction](Protocar-Intro)  
     * Methodics
-        * [Ecosystem](Protocar-Ecosystem)
-        * [Hardware-Architecture](Protocar-Architure)
+        * [Ecosystem](Protocar-in-Ecosystem)
+        * [Hardware-Architecture](Protocar-Architecture)
         * [Hard-/Software-Prerequisites](Protocar-Prereqs)
         * [Setup - IBM Iot Gateway](Protocar-IoTGateway)
         * [Wiring/Fritzing](Protocar-Wiring)
-        * [Custom Boards](Protocar-Custom-Boards)
-        * [Lego Technic Chassis](Protocar-Lego-Technic-Chassis)
         * [Implementations](Protocar-Implementations)
-    * [Conclusion](Protocar-Conclusion)
-    * [Protocar-Versions](Protocar-Versions)
+    * [Protocar-Gallary](Protocar-Gallary)
     * [Sources](Protocar-Sources)
