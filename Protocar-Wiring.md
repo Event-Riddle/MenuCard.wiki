@@ -7,7 +7,7 @@ Mictroelectronic-foundations are highly recommanded before using powered circuit
 
 # ad Setup:
 We used an extended wiring-setup by building-up a an own breakout-board and patch-field to have the maximum modularity. We also include three different voltage-cicuits (3.3V, 5V, 9V) to avoid shortcuts and damages of the sensor and other components.
-*To build up an "big" circuit with all Units you have to use the >>>same<<< GND/Ground. Otherwise all transmissions will fail!!!**
+**To build up an "big" circuit with all Units you have to use the >>>same<<< GND/Ground. Otherwise all transmissions will fail!!!**
 
 ***
 # The IoT-Client (Raspberry Pi V3 - Device A)
