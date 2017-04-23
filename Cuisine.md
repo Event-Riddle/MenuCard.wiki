@@ -1,5 +1,5 @@
-Author: Charalampos Georgiadis (Software Engineer @ axregio3)
-
+- **Author:** Charalampos Georgiadis (Software Engineer @ axregio3)
+- **Git:** https://github.com/Event-Riddle/Cuisine
 Cuisine is mainly concerned with the construction of the Ui.
 
 # Components
