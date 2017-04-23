@@ -1,0 +1,54 @@
+# Tasking
+
+This table should give an overview of Riddle specific tasks and their processors.
+
+**Legend:**
+
+- JS: Julian Skupnjak
+- CG: Charalampos Georgiadis
+- OO: Öznur Öner
+- RQ: Research Question
+
+**Research:**
+
+| Topic  |  Owner | Link
+|:-:|:-:|:-:
+| RQ1  | OO  | [link]()  
+| RQ2 | CG  | [link]()
+| RQ3  | JS  | [link]()
+
+**Riddle Design**
+
+| Topic | Owner | Link
+|:-:|:-:|:-:
+| Riddle Architecture | JS | [link](design-notes)
+| Frontend Desing | CG | [link]()
+| Data Design | CG, JS | **no-link**
+| API Design | CG, JS | **no link**
+
+**Project Scenario**
+
+| Topic | Owner | Link
+|:-:|:-:|:-:
+| Use Cases | CG, OO, JS | [link]()
+| Data Simulation | OO | [link]()
+| Protocar | OO | [link]()
+
+
+**Development Riddle:**
+
+| Component | Owner | Link
+|:-:|:-:|:-:
+| UI & WebServer| CG | [link](Cuisine)
+| Controller | JS | [link](lucullus)
+| API | JS | [link](riddle-api)
+| Filter | CG | [link](riddle-screen)
+| Correlator | JS | [link](correlator)
+| Whisk Actions | CG | [link]()
+
+**Third-Party Setup**
+
+| Service | Owner | Link
+|:-:|:-:|:-:
+| IoT Gateway | OO, JS| [link]()
+| CloudAMQP | CG, JS | [link]()

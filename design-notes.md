@@ -41,7 +41,7 @@ Lucullus consumes messages from the IBM Watson IoT gateway and passes them to th
 
 ### Correlator - "Riddle-Correlator" `Go`
 
-[Riddle-Correlator](correlator) is an event-correlation component. It passes only those events that hold a specific value for a specific period of time, called *time treshold*. 
+[Riddle-Correlator](correlator) is an event-correlation component. It passes only those events that hold a specific value for a specific period of time, called *time treshold*.
 
 ## Third-Party Services
 

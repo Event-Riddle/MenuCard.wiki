@@ -5,7 +5,6 @@
   * [About](About)
   * [How to use this wiki](howto)
   * [Riddle-Specific Links](Links)
-  * [Tasking](tasking)
 * Project
   * [Project Definition](project-definition)
   * [Project Scenario](project-scenario)
