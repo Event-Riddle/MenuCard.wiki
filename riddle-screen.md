@@ -127,5 +127,5 @@ If the filter confit is set **include**, the messages thet are not matched where
 ![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/initScreen.png)
 ## filtering
 ![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/filteringScreen.png)
-## logic
+## filtering logic
 ![filter](https://github.com/Event-Riddle/MenuCard/blob/master/img/filter.png)
