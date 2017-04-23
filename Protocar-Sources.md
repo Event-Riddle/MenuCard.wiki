@@ -30,3 +30,8 @@
 - [RFID RC522](www.msp-instructions.de/rfid-rc522-und-arduino-part-1/)
 - [I2C Display](www.yourduino.com)
 - [NAIS Japan Pressure Chip ADP42A23](https://www.relayspec.com/catalogs/002200/2005/002200_Pressure_Sensors.pdf)
+
+
+
+***
+_Author: Öznur Öner (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)_
