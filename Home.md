@@ -24,11 +24,10 @@
     * [Git-Repository](git-repository)
     * [Slack & ZenHub](slack)
   * Protocar  
-    * Methodics
-        * [Ecosystem](Protocar-in-Ecosystem)
-        * [Hardware-Architecture](Protocar-Architecture)
-        * [Hard-/Software-Prerequisites](Protocar-Prereqs)
-        * [Wiring/Fritzing](Protocar-Wiring)
-        * [Implementations](Protocar-Implementations)
+    * [Ecosystem](Protocar-in-Ecosystem)
+    * [Hardware-Architecture](Protocar-Architecture)
+    * [Hard-/Software-Prerequisites](Protocar-Prereqs)
+    * [Wiring/Fritzing](Protocar-Wiring)
+    * [Implementations](Protocar-Implementations)
     * [Protocar-Gallary](Protocar-Gallary)
     * [Sources](Protocar-Sources)
