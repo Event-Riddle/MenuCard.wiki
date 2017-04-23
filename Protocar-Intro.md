@@ -12,4 +12,6 @@ The major-goal in this section is to build up a prototypical vehicle which conta
 
 The Protocar-Main-Unit (=ECU) and the Protocar-Stabilization-Unit are fully indipendent to eachother. While the ECU is continuously connected to the iot-gateway the Stabilization-Unit is awaiting incoming commands in idle-mode.
 
+
+***
 _Author: Öznur Öner (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)_
