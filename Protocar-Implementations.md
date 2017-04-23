@@ -849,7 +849,255 @@ void loop() {
   //  releaseLock();
 }
 ```
+# IoT-Client (RaspberryPi 3 - Device A)
 
+ioT_client_full_s1mk1_final.py
+
+```
+#import
+import RPi.GPIO as GPIO
+import time
+import serial
+import thread
+import os, json
+import ibmiotf.application
+import uuid
+import ast #for casting String into dictionary-datatype
+import sys
+import random
+import datetime
+GPIO.setmode(GPIO.BCM)
+RED = 26
+BLUE = 21
+GREEN = 20
+
+GPIO.setup(RED, GPIO.OUT)
+GPIO.setup(GREEN, GPIO.OUT)
+GPIO.setup(BLUE, GPIO.OUT)
+
+################GLOBAL ATTRIBUTES################################
+counter = 0 #value of impules
+client = None #IoT
+myData =None #payload
+
+# Define Serial-Devices
+baud = 57600
+print "Starting app...(15 seconds delay)"
+ser0 = serial.Serial('/dev/ttyACM0',baud) #right-down
+ser1 = serial.Serial('/dev/ttyACM1',baud) #right-down
+
+time.sleep(15)
+
+payload1 = None
+payload0 = None
+payloadFinal = None
+delay = 0.005
+def bled(duration):
+    GPIO.output(RED,0)
+    GPIO.output(GREEN,0)
+    GPIO.output(BLUE,1)
+    time.sleep(duration)
+    GPIO.output(RED,0)
+    GPIO.output(GREEN,1)
+    GPIO.output(BLUE,0)
+    time.sleep(duration)
+    GPIO.output(RED,1)
+    GPIO.output(GREEN,0)
+    GPIO.output(BLUE,0)
+    time.sleep(duration)
+    GPIO.output(RED,0)
+    GPIO.output(GREEN,0)
+    GPIO.output(BLUE,0)
+    
+def led():
+    GPIO.output(GREEN,1)
+    time.sleep(delay)
+    GPIO.output(GREEN,0)
+    
+def myCommandCallback(cmd): #LED-Activator
+    if cmd.event == "light":
+        print "regIn"
+        payload = json.loads(cmd.payload)
+        print "regOut"
+
+def iotConnection():
+    print "\nConneting to IBM IoT..."
+    options = ibmiotf.application.ParseConfigFile("/home/pi/Desktop/PiProjekte/device.cfg")
+    options["deviceId"] = options["id"]
+    options["id"] = "aaa" + options["id"]
+    client = ibmiotf.application.Client(options)
+    client.connect()
+    client.deviceEventCallback = myCommandCallback
+    client.subscribeToDeviceEvents(event="light")
+    print "Connection ok"
+
+def flushSerial():
+    print "\nFlushing Serial..."
+    ser0.flushInput()
+    ser1.flushInput()
+    print "Serial flushed"
+
+def getSer0():
+    #flushSerial()
+    print "\nReading Serial0..."
+    read_serial0=ser0.readline()
+    temp0 = str(read_serial0)
+    leng0 = len(temp0)-2
+    data0 = temp0[:leng0]
+    print "Serial0 readed"
+    return data0
+
+def getSer1():
+    #flushSerial()
+    print "\nReading Serial1..."
+    read_serial1=ser1.readline()
+    temp1 = str(read_serial1)
+    leng1 = len(temp1)-2
+    data1 = temp1[:leng1]
+    print "Serial1 readed"
+    return data1
+    
+if __name__ == '__main__':
+    try:
+        flushSerial()
+        #iotConnection()
+
+        print "\nConneting to IBM IoT..."
+        options = ibmiotf.application.ParseConfigFile("/home/pi/Desktop/PiProjekte/device.cfg")
+        options["deviceId"] = options["id"]
+        options["id"] = "aaa" + options["id"]
+        client = ibmiotf.application.Client(options)
+        client.connect()
+        client.deviceEventCallback = myCommandCallback
+        client.subscribeToDeviceEvents(event="light")
+        print "Connection ok"
+
+        print "Starting loop in 5 Seconds..."
+        time.sleep(5)
+
+        while True:
+            print "\n--------------------------------------------------------------------------"
+            print "Beginn Transaction "+datetime.datetime.now().isoformat()
+            print "--------------------------------------------------------------------------"
+            time.sleep(delay)
+            data0 = getSer0()
+            data1 = getSer1()
+            led()
+            if (data0 != None and len(data0) >30):
+                print "Data0:"
+                print len(data0)
+                print data0
+                babis = data0.split(' , ', 6)
+                #print babis[0]
+                #print babis[1]
+                #print babis[2]
+                #print babis[3]
+                #print babis[4]
+                #print babis[5]
+                #print babis[6]
+                led()
+                print "Data1:"
+                print len(data1)
+                print data1
+                led()
+                #payload0=ast.literal_eval("{"+data0+"}")
+                #print payload0
+                #if(payload0["filter-speed"]=='filter-speed'):
+                 #   myData0 = "\"filter-speed\" : \""+payload0["filter-speed"]+"\" , \"unit\" : \"rpm\" , \"active\" : \"true\", \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+
+                myData = "\"filter-engTemp\" : \""+ str(babis[0]) +  "\" , \"name\" : \"filter-engTemp\" , \"value\" : \""+ str(babis[0]) +  "\" , \"unit\" : \"Celsius\" , \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+                myData1 = "\"filter-irTemp\" : \""+ str(babis[1]) +  "\" , \"name\" : \"filter-irTemp\" , \"value\" : \""+ str(babis[1]) +  "\" , \"unit\" : \"Celsius\" , \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+                myData2 = "\"filter-ecuTemp\" : \""+ str(babis[2]) +  "\" , \"name\" : \"filter-ecuTemp\" , \"value\" : \""+ str(babis[2]) +  "\" , \"unit\" : \"Celsius\" , \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+                myData3 = "\"filter-humidity\" : \""+ str(babis[3]) +  "\" , \"name\" : \"filter-humidity\" , \"value\" : \""+ str(babis[3]) +  "\" , \"unit\" : \"Percent\" , \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+                myData4 = "\"filter-xPos\" : \""+ str(babis[4]) +  "\" , \"name\" : \"filter-xPos\" , \"value\" : \""+ str(babis[4]) +  "\" , \"unit\" : \"Vector\" , \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+                myData5 = "\"filter-yPos\" : \""+ str(babis[5]) +  "\" , \"name\" : \"filter-yPos\" , \"value\" : \""+ str(babis[5]) +  "\" , \"unit\" : \"Vector\" , \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+                myData6 = "\"filter-zPos\" : \""+ str(babis[6]) +  "\" , \"name\" : \"filter-zPos\" , \"value\" : \""+ str(babis[6]) +  "\" , \"unit\" : \"Vector\" , \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+                myData7 = "\"filter-speed\" : \""+ str(data1) +  "\" , \"name\" : \"filter-speed\" , \"value\" : \""+ str(data1) +  "\" , \"unit\" : \"RPM\" , \"timestamp\" : \""+datetime.datetime.now().isoformat()+"\""
+                led()
+                print "Checkpoint1...data-preperation"
+                #print myData
+                #print myData1
+                #print myData2
+                #print myData3
+                #print myData4
+                #print myData5
+                #print myData6
+                #print myData7
+                led()
+                myDataFinal = ast.literal_eval("{"+myData+"}")
+                myDataFinal1 = ast.literal_eval("{"+myData1+"}")
+                myDataFinal2 = ast.literal_eval("{"+myData2+"}")
+                myDataFinal3 = ast.literal_eval("{"+myData3+"}")
+                myDataFinal4 = ast.literal_eval("{"+myData4+"}")
+                myDataFinal5 = ast.literal_eval("{"+myData5+"}")
+                myDataFinal6 = ast.literal_eval("{"+myData6+"}")
+                myDataFinal7 = ast.literal_eval("{"+myData7+"}")
+                led()
+                #print myDataFinal
+                #print myDataFinal1
+                #print myDataFinal2
+                #print myDataFinal3
+                #print myDataFinal4
+                #print myDataFinal5
+                #print myDataFinal6
+                #print myDataFinal7
+                led()
+                print "Checkpoint2...sending 1/8"
+                client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myDataFinal)
+                time.sleep(delay)
+                print "Checkpoint3...sending 2/8"
+                client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myDataFinal1)
+                time.sleep(delay)
+                print "Checkpoint4...sending 3/8"
+                client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myDataFinal2)
+                time.sleep(delay)
+                print "Checkpoint5...sending 4/8"
+                client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myDataFinal3)
+                time.sleep(delay)
+                print "Checkpoint6...sending 5/8"
+                client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myDataFinal4)
+                time.sleep(delay)
+                print "Checkpoint7...sending 6/8"
+                client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myDataFinal5)
+                time.sleep(delay)
+                print "Checkpoint8...sending 7/8"
+                client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myDataFinal6)
+                time.sleep(delay)
+                print "Checkpoint9...sending 8/8"
+                client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myDataFinal7)
+                time.sleep(delay)
+                print "Checkpoint10...complete"
+                
+                led()
+                #else:
+                 #   myData0 = "no match"
+                  #  break
+                #print payload0["filter-speed"]
+                #print myData0
+
+
+                counter = counter+1
+                #myData0Final = ast.literal_eval("{"+myData0+"}")
+                print "\n--------------------------------------------------------------------------"
+                print "End Transaction "+datetime.datetime.now().isoformat()
+                print "--------------------------------------------------------------------------"
+                print "\nCounter at " + str(counter)
+                bled(delay)
+                
+                #print "\nPayload is " + str(myData0)
+                #Client.publishEvent("raspberrypi", options["deviceId"], "input", "json", myData0Final)  
+    except ibmiotf.ConnectionException as e:
+        print e
+
+    except KeyboardInterrupt:
+        print "PRG finished"
+
+    #except:
+     #   print "Undefined Exception"
+      #  time.sleep(2)
+       # python = sys.executable
+        #os.execl(python, python, * sys.argv)
+```
 # Stabilization-Unit (RaspberryPi 3 - Device B)
 
 rangehood.php (default-path: /var/www/html)
