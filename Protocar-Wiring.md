@@ -33,7 +33,8 @@ Figure 3: RPM-Unit (Arduino Uno)
 
 # The Triggering-Unit (Arduino Uno V3)
 
-*** NOTE: A Multifunction-Shield is used in our setup!!! 
+*** NOTE: A Multifunction-Shield is used in our setup!!! In our case we used the NAIS Pressure Chip ADP42A23.
+
 ### protocar/pc_f_compUnit.fzz
 ![fritzing4](https://github.com/Event-Riddle/MenuCard/blob/master/img/fritzing/pc_f_compUnit.png)
 Figure 4: Triggering-Unit (Arduino Uno) 
