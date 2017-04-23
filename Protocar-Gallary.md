@@ -31,11 +31,11 @@
 ***
 
 ## Series 1 Mk. 11
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk11.jpg)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk11.png)
 ***
 
 ## Series 1 Mk. 12
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk2.jpg)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk12.jpg)
 ***
 
 ## Series 1 Mk. 0 (Redesigning-Phase)
