@@ -2,7 +2,6 @@
 
 http://riddle.mybluemix.net/
 
-## Riddle-API (CookBook)
+## Riddle-API
 
 http://riddle-api.mybluemix.net/
-

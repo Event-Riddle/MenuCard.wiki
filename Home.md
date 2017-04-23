@@ -1,20 +1,22 @@
-## Welcome to the Riddle Menu Card!
+## Welcome to the Riddle Wiki!
 
-Everything what Riddle serves you can find here.
 * General
+  * [About](About)
   * [How to use this wiki](howto)
   * [Riddle-Specific Links](Links)
-  * [About](About)
 * Project
   * [Project Definition](project-definition)
   * Project Scenario
   * [Design Notes](design-notes)  
   * Microservices
     * [Cuisine](Cuisine)
-    * Lucullus
+    * [Lucullus](lucullus)
     * [Riddle-API](riddle-api)
-    * Correlator
-    * [Riddle-Screen](riddle-screen)
+    * Event-Handling Components
+      * [Riddle-Screen](riddle-screen)
+      * [Riddle-Correlator](correlator)
+  * Third-Party Services
+    * [Watson IoT]()
     * [Honey-Pot](honey-pot)
   * Development
     * [CI/CD Pipeline](Concourse)
@@ -32,9 +34,5 @@ Everything what Riddle serves you can find here.
         * [Lego Technic Chassis](Protocar-Lego-Technic-Chassis)
         * [Implementations](Protocar-Implementations)
     * [Conclusion](Protocar-Conclusion)
-<<<<<<< HEAD
-    * [Sources](Protocar-Sources)
-=======
     * [Protocar-Versions](Protocar-Versions)
     * [Sources](Protocar-Sources)
->>>>>>> 8dbd6310c8952bf088e9624da65692bb1ef4b06b

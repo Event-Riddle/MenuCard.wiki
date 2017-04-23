@@ -1,39 +1,58 @@
 # Riddle Design Notes
 
-Riddle is a microservice architecture which consists out of 6 major components. All components are hosted on IBM Bluemix.
+Riddle is a microservice architecture which consists out of 6 major components. All components are hosted on [IBM Bluemix](https://www.ibm.com/cloud-computing/bluemix/cloud-servers).
 
 ![alt text](images/riddle-design.png "Riddle Design")
 
-## Cuisine - UI
+## User Interface - "Cuisine" `NodeJS`|`AngularJS`
 
-Cuisine is the user interface for Riddle and is written with AngularJS and NodeJS.
+[Cuisine](Cuisine) is the user interface for Riddle.
 
-## Lucullus - Control Unit
+## Controller - "Lucullus" `Go`
 
-Lucullus is the *brain* of `Riddle`. It coordinates the event-handling chain and the config for every Event-Handling component.
+[Lucullus](lucullus) is the *brain* of `Riddle`. It coordinates the event-handling chain for every Event-Handling component and their configuration.
+
+Lucullus consumes messages from the IBM Watson IoT gateway and passes them to the first event-handling component in the event-handling chain. It waits for all events, that has passed the event-handling chain. Each incomming event triggers then an action in OpenWhisk.
 
 **Components**
 
-**clacker/wiot:** Subscribes to the IBM Watson IoT gateway topic. It consumes and publishes all incomming events to the first event-handling component defined in the event-handling chain.
+- **wiot:** Connects to the Watson IoT service
 
-**trigger/openwhisk:** Subscribes to the `lucullus` event queue, which contains all by the event chain handled events. Each incomming event on this cue triggers an action in OpenWhisk. 
+- **openwhisk:** Triggers actions on OpenWhisk using the OpenWhisk RESTful API
 
-### CookBook - API
+- **honeypotconn:** Connects to the message bus
 
-the CookBook is Lucullus' cook book, the API.
+- **api:** Implements the RESTful API for Lucullus
 
-### DB - Data Base
+## API/DataBase - "Riddle-API" `Go`
 
-DB is the Data Base of Lucullus and saves all configs for Riddle.
+[Riddle API](riddle-api) is a *no-sql* database with an API on top to provide [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations for user and comonent data.
 
-## FastFood - Event Gateway (Naming not final)
+## Event-Handling Components
 
-FastFood is the IoT Gateway (IBM Watson IoT) of Riddle. All incoming events are published at that component and consumed by Lucullus Clacker.
+### Filter - "Riddle-Screen" `NodeJS`
 
-## Riddle-Screen - Event-Handler
+[Riddle-Screen](riddle-screen) is an event-filtering component, which provides four modes:
 
-Riddle-Screen is a collection of event-handling components. Each component is processing events in his associated message pot (topic).
+- **Exclude/Match:** Excludes events that matches a specific value
+- **Include/Match:** Includes events that matches a specific value
+- **Exclude/Range:** Excludes events with a specific value within a specific range
+- **Include/Range:** Includes events with a specific value within a specific range
 
-## Honey Pot - Message Bus
+### Correlator - "Riddle-Correlator" `Go`
 
-Honey Pot is the message bus of riddle.
+[Riddle-Correlator](correlator) is an event-correlation component. It passes only those events that hold a specific value for a specific period of time, called *time treshold*. 
+
+## Third-Party Services
+
+### IBM Watson IoT - IoT Gateway
+
+[The Watson IoT platform](https://www.ibm.com/internet-of-things/platform/watson-iot-platform/) is a IoT platform to securly connect, control, and manage IoT devices. The *Riddle* project, makes use of Watson IoT gateway. IoT device needs to be connected to the IoT gateway and publish thier messages to a specific topic. All events will be picked up by `Lucullus`.
+
+### CloudAMQP - Message Bus a.k.a "Honeypot"
+
+[CloudAMQP](https://www.cloudamqp.com/) provides a [RabbitMQ]() cluster as a service. *Riddle* uses CloudAMQP as message bus for the event-handling components (filter, correlator, etc.). Each component has is own message queue.
+
+---
+
+_Author: Julian Skupnjak (Software Engineer @IBM Bluemix)_

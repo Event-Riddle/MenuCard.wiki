@@ -1,7 +1,7 @@
 # About
 
 * Bluemix
-* OpenWhisk 
+* OpenWhisk
 * Reutlingen University & HHZ (Herman Hollerith Zentrum) Boeblingen, Germany
 * Project Members
   * Julian Skupnjak [GorillaJulz] (Software Engineer @ IBM Bluemix)
