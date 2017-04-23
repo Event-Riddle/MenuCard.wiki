@@ -88,3 +88,5 @@ gpio write 25 1
 http://www.raspberrypi-tutorials.de/software/dyndns-mit-no-ip-fuer-den-raspberry-pi-einrichten.html
 
 
+NAIS Japan Pressure Chip ADP42A23
+https://www.relayspec.com/catalogs/002200/2005/002200_Pressure_Sensors.pdf
