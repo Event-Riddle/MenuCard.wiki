@@ -1,3 +1,8 @@
+[< back](https://github.com/Event-Riddle/MenuCard/wiki)
+
+The following wiring-schemata is a minimal-modulary-setup! The modularity can further reduced by using a D/A-IC and a GPIO-extention which wasn't a part of this documentation.
+**No warranty for damages caused by mistakes in the following wiring-schemata!
+Mictroelectronic-foundations are highly recommanded before using powered circuits and wiring microcontrollers!!!**
 
 ***
 ### protocar/pc_f_devA.fzz
