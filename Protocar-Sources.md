@@ -4,6 +4,13 @@
 4. [RaspberryPi-Homepage](www.raspberrypi.org)
 5. [RFID and Arduino](www.msp-instructions.de/rfid-rc522-und-arduino-part-1/)
 
+IoT-Client
+
+##http://stackoverflow.com/questions/13890935/does-pythons-time-time-return-the-local-or-utc-timestamp
+https://pypi.python.org/pypi/ibmiotf
+https://wiki.fhem.de/wiki/Raspberry_Pi_und_1-Wire
+https://www.raspiprojekt.de/machen/basics/schaltungen/9-1wire-mit-temperatursensor-ds18b20.html?showall=&start=1
+https://www.tutorialspoint.com/python/python_multithreading.htm
 
 RPM Unit
 rpm_unit3_FINAL
