@@ -9,7 +9,7 @@
 - [1wire](https://wiki.fhem.de/wiki/Raspberry_Pi_und_1-Wire)
 - [Apache Tomcat](https://www.stewright.me/2012/09/tutorial-install-apache-php-and-mysql-on-raspberry-pi/)
 - [no-ip.com Client](http://www.noip.com/support/knowledgebase/install-ip-duc-onto-raspberry-pi/)
-- [no-ip.com Cleint2](http://www.raspberrypi-tutorials.de/software/dyndns-mit-no-ip-fuer-den-raspberry-pi-einrichten.html)
+- [no-ip.com Client2](http://www.raspberrypi-tutorials.de/software/dyndns-mit-no-ip-fuer-den-raspberry-pi-einrichten.html)
 - [phpMyAdmin](https://www.stewright.me/2012/09/tutorial-install-phpmyadmin-on-your-raspberry-pi/)
 - [GPIO-Access over Terminal](http://blog.simtronyx.de/raspberry-pi-led-ein-und-ausschalten/)
 - [GPIO-Table over Terminal](https://openclipart.org/detail/264608/raspberry-pi-gpio-pin-layout-with-pi)
