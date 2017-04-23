@@ -15,11 +15,11 @@
 ***
 
 ## Series 1 Mk. 7
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk7.jpg)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk7.jpeg)
 ***
 
 ## Series 1 Mk. 8
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk8.jpg)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk8.jpeg)
 ***
 
 ## Series 1 Mk. 9
@@ -39,7 +39,7 @@
 ***
 
 ## Series 1 Mk. 0 (Redesigning-Phase)
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/allComp.jpg)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/allComps.jpg)
 ***
 
 ## Series 1 Mk. 1
