@@ -32,6 +32,5 @@
         * [Setup - IBM Iot Gateway](Protocar-IoTGateway)
         * [Wiring/Fritzing](Protocar-Wiring)
         * [Implementations](Protocar-Implementations)
-    * [Conclusion](Protocar-Conclusion)
     * [Protocar-Gallary](Protocar-Gallary)
     * [Sources](Protocar-Sources)
