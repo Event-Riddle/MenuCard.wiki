@@ -1,4 +1,5 @@
 ## Welcome to the Riddle Wiki!
+![logo](https://github.com/Event-Riddle/MenuCard/blob/master/img/riddle_logo.png)
 
 * General
   * [About](About)
