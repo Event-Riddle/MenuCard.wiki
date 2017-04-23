@@ -11,6 +11,8 @@
 
 ### protocar/main_unit_v3_final.ino
 
+This sketch was also tested on arduino uno v3 clone. The data-read-rate und processing-rate was not efficient enough. The serial-commucation at 57600 baud results information-gaps in messages => RPi Device A received fragments and throws exceptions. The Phyton-code waits for a key-value-pair to parsed it into python-dictionary-datatype (ast).
+
 ```
 //Main-Measurement-Unit V3
 //by Oeznur Oener (2017-04-17)
@@ -544,6 +546,8 @@ void loop(void) {
 # RPM-Unit 
 (on Arduino Uno)
 
+Arduino Uno was expanded by multifunction-shield (MFS). If MFS is not available for you, delete all MFS-Calls in the folling Sketch! The 1602-LCD was entended with i2c-Controller with was connected to Arduino Uno via i2c (SDA/SCL)
+
 ### protocar/rpm_unit_v3_final.ino
 
 ```
@@ -627,6 +631,10 @@ void loop() {
 
 # Triggering-Unit
 (on Arduino Uno)
+
+The NAIS Pressure Sensor ADP42A23 have to wired correctly. Otherwise you will get negative signed value!
+In some cases the measuring of pressure will fail an causes an infinite-loop or a to high pressure-max-value!
+Make sure that your air-system is fused by an airtank and a valve to avoid explosion of airbag by overpressure.
 
 ### protocar/triggering_unit_v1_final.ino
 
@@ -863,6 +871,8 @@ void loop() {
 
 # IoT-Client 
 (on RaspberryPi 3 - Device A)
+
+The last exception-handling is obsolete for our protocar. Its only recommended when there is no TFT or input-peripherial.
 
 ### protocar/ioT_client_full_s1mk1_final.py
 
@@ -1115,6 +1125,8 @@ if __name__ == '__main__':
 # Stabilization-Unit 
 (on RaspberryPi 3 - Device B)
 
+The logic can be transfered into a py-Files. In this case the permissions must be setted in py-file and for pi/www-data-user! See below "Manual-Stablization-System"
+ 
 ### protocar/rangehood.php (default-path: /var/www/html)
 
 ```
