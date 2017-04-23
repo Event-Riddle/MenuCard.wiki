@@ -44,7 +44,7 @@ This table should give an overview of Riddle specific tasks and their processors
 | API | JS | [link](riddle-api)
 | Filter | CG | [link](riddle-screen)
 | Correlator | JS | [link](correlator)
-| Whisk Actions | CG | [link]()
+| Whisk Actions | CG | [link](open_whisk)
 
 **Third-Party Setup**
 
