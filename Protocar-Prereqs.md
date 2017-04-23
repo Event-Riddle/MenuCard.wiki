@@ -77,7 +77,7 @@ We used ddns-service from [no-ip.com](http://www.noip.com/support/knowledgebase/
 The socket must be reachable from internet. To achieve this the NAT-rules must be setted on the isp-router.
 There are to many different types of isp-router to explain the right step.
 
-###Fritz-Box 7580
+### Fritz-Box 7580
 1. login to fritz.box with your credentials
 2. navigate to `Internet->Access->Portforwading->add device`
 3. enter your local information (IP, Port etc.)
