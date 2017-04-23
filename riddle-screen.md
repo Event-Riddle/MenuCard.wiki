@@ -1,5 +1,5 @@
-_Author: Charalampos Georgiadis (Software Engineer @ axregio3)
-
+- **Author:** Charalampos Georgiadis (Software Engineer @ axregio3)
+- **Git:** https://github.com/Event-Riddle/Riddle-Screen
 # Riddle-Screen
 
 Riddle-screen includes all event handling components and is used to reduce unnecessary costly messages that are triggered at openwhysk.
