@@ -1,4 +1,4 @@
-1. [Main-Unit (Arduino Mega 2560)](#Main-Unit)
+1. [Main-Unit](#Main-Unit)
 2. [RPM-Unit (Arduino Uno)](#RPM-Unit)
 3. [Triggering-Unit (Arduino Uno)](#Triggering-Unit)
 4. [IoT-Client (RPi Device A)](#IoT-Client)
