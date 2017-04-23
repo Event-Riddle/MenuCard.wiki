@@ -1,4 +1,4 @@
-Author: Charalampos Georgiadis (Software Engineer @ axregio3)
+**Author:** Charalampos Georgiadis (Software Engineer @ axregio3)
 
 # Git-repository
 For the version control we used github as it is particularly suitable for larger software projects.
