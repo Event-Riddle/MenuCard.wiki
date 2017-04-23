@@ -1,1 +1,16 @@
 [< back](https://github.com/Event-Riddle/MenuCard/wiki)
+
+The Protocar is representing the costumer-side in this project.
+
+Nowadays many cars (customer-product) are smart-powered and offer for example entertainment- and connectivity service to the driver to make driving expericence more comfortable. 
+
+On the one hand these mentioned customer-driven services are selling arguments for many manufactors. On the other hand manufactors like Ford Motor Company provide advanced features to their costumers. Ford-Customers who have compatible smart-cars can manually access to telemetry-data from the Board-Computer / ECU (Electronic Control Unit) of their own car. The optained telemetry-data can be uploaded manually from the Ford-Webside to check the carhealth and arrange a service appointment for the maintenance or repair if necessary.
+
+But what if all telemetry-data would be completely uploaded automatically in realtime and process data only if event- or state criteria are fulfilled? Under consideration of all necessary data processes one of the results for the car-manufactors and customers might be amongst preventive steps of avoiding engine-failures equally a general cost reduction. An other question is if a failsafe-system could avoid or predict failures and injuries (errors?) before happening by stopping the car for example with an autopilot-malfunction (Client) via observer-instance (Server) in case of precaution.
+
+The major-goal in this section is to build up a prototypical vehicle which contains different unit-systems in a modulary-connection to each other. Telemetry-Data will be sent over an iot-interface to the IBM IoT-Gateway-Service. After processing/filtering telemetry-data in Luculus specific actions will be triggered in OpenWisk therefore this actions will triggering specific actions in/on the protocar.
+
+The Protocar-Main-Unit (=ECU) and the Protocar-Stabilization-Unit are fully indipendent to eachother. While the ECU is continuously connected to the iot-gateway the Stabilization-Unit is awaiting incoming commands in idle-mode.
+
+***
+_Author: Öznur Öner (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)_

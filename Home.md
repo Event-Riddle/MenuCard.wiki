@@ -16,21 +16,20 @@
     * Event-Handling Components
       * [Riddle-Screen](riddle-screen)
       * [Riddle-Correlator](correlator)
+  * OpenWhisk
+    * [OpenWhisk](open_whisk)
   * Third-Party Services
-    * [Watson IoT]()
+    * [Watson IoT](Protocar-IoTGateway)
     * [Honey-Pot](honey-pot)
   * Development
     * [CI/CD Pipeline](Concourse)
     * [Git-Repository](git-repository)
     * [Slack & ZenHub](slack)
-  * Protocar
-    * [Introduction](Protocar-Intro)  
-    * Methodics
-        * [Ecosystem](Protocar-in-Ecosystem)
-        * [Hardware-Architecture](Protocar-Architecture)
-        * [Hard-/Software-Prerequisites](Protocar-Prereqs)
-        * [Setup - IBM Iot Gateway](Protocar-IoTGateway)
-        * [Wiring/Fritzing](Protocar-Wiring)
-        * [Implementations](Protocar-Implementations)
+  * Protocar  
+    * [Ecosystem](Protocar-in-Ecosystem)
+    * [Hardware-Architecture](Protocar-Architecture)
+    * [Hard-/Software-Prerequisites](Protocar-Prereqs)
+    * [Wiring/Fritzing](Protocar-Wiring)
+    * [Implementations](Protocar-Implementations)
     * [Protocar-Gallary](Protocar-Gallary)
     * [Sources](Protocar-Sources)
