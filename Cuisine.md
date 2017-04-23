@@ -1,4 +1,4 @@
-_Author: Charalampos Georgiadis (Software Engineer @ axregio3)
+Author: Charalampos Georgiadis (Software Engineer @ axregio3)
 
 Cuisine is mainly concerned with the construction of the Ui.
 
@@ -140,7 +140,7 @@ For example if you add or change the configuration of the filter, correlator and
 
 **See also:**
 
-http://riddle-api.mybluemix.net/
+**Link:** http://riddle-api.mybluemix.net/
 
 ```
   return {
@@ -229,13 +229,13 @@ var ws = 'ws://lucullus.mybluemix.net/count';
 ```
 **See also:**
 
-http://riddle-api.mybluemix.net/
+**Link:** http://riddle-api.mybluemix.net/
 
 ## User Web Interface
 
 **Check the UI:**
 
-http://riddle.mybluemix.net/#/struct
+**Link:** http://riddle.mybluemix.net/#/struct
 
 
 
