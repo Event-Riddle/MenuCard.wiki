@@ -1,4 +1,11 @@
-# Main-Unit (Arduino Mega 2560)
+1. [Main-Unit (Arduino Mega 2560)](#Main-Unit)
+2. [RPM-Unit (Arduino Uno)](#RPM-Unit)
+3. [Triggering-Unit (Arduino Uno)](#Triggering-Unit)
+4. [IoT-Client (RPi Device A)](#IoT-Client)
+5. [Stabilization-Unit(RPi Device B)](#Stabilization-Unit)
+
+# Main-Unit 
+## (on Arduino Mega 2560)
 
 main_unit_v3_final.ino
 
@@ -532,7 +539,8 @@ void loop(void) {
 }
 ```
 
-# RPM-Unit (Arduino Uno)
+# RPM-Unit 
+##(on Arduino Uno)
 
 rpm_unit_v3_final.ino
 
@@ -615,7 +623,8 @@ void loop() {
 }
 ```
 
-# Triggering-Unit(Arduino Uno)
+# Triggering-Unit
+## (on Arduino Uno)
 
 triggering_unit_v1_final.ino
 
@@ -849,12 +858,15 @@ void loop() {
   //  releaseLock();
 }
 ```
-# IoT-Client (RaspberryPi 3 - Device A)
+
+# IoT-Client 
+## (on RaspberryPi 3 - Device A)
 
 ioT_client_full_s1mk1_final.py
 
 ```
-#import
+#IoT-Client Series1 Mk.I
+#by Oeznur Oener (2017-04-17)
 import RPi.GPIO as GPIO
 import time
 import serial
@@ -1075,7 +1087,6 @@ if __name__ == '__main__':
                 #print payload0["filter-speed"]
                 #print myData0
 
-
                 counter = counter+1
                 #myData0Final = ast.literal_eval("{"+myData0+"}")
                 print "\n--------------------------------------------------------------------------"
@@ -1098,12 +1109,16 @@ if __name__ == '__main__':
        # python = sys.executable
         #os.execl(python, python, * sys.argv)
 ```
-# Stabilization-Unit (RaspberryPi 3 - Device B)
+
+# Stabilization-Unit 
+## (on RaspberryPi 3 - Device B)
 
 rangehood.php (default-path: /var/www/html)
 
 ```
 <?php
+//Stablisation-API-V1
+//by Oeznur Oener (2017-04-17)
 $initPos = 0;
 //Pin als Ausgang definieren
 //RED-LED
@@ -1202,13 +1217,15 @@ if(isset($_GET['mode'])) {
 </span>
 ``` 
 
+## Optional: Manual-Stablization-System
 
 stab_unit_v1.py
 
 ```
+#Manual-Stabilization-System V1
+#by Oeznur Oener (2017-04-17)
 import RPi.GPIO as GPIO
 import time
-
 GPIO.setmode(GPIO.BCM)
 GPIO.setup(5, GPIO.OUT)
 GPIO.setup(6, GPIO.OUT)
