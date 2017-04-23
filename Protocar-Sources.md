@@ -49,3 +49,35 @@ trigger_unit_1_FINAL.ino
  Backpack Interface labelled "YwRobot Arduino LCM1602 IIC V1"
  MOST use address 0x27, a FEW use 0x3F
  terry@yourduino.com */
+
+
+RPIB
+13.04.2017 18:46
+http://www.noip.com/support/knowledgebase/install-ip-duc-onto-raspberry-pi/
+
+13.04.2017 21:10
+https://www.stewright.me/2012/09/tutorial-install-apache-php-and-mysql-on-raspberry-pi/
+
+/etc/init.d/apache2 restart
+
+https://www.stewright.me/2012/09/tutorial-install-phpmyadmin-on-your-raspberry-pi/
+
+
+23:20
+http://blog.simtronyx.de/raspberry-pi-led-ein-und-ausschalten/
+https://openclipart.org/detail/264608/raspberry-pi-gpio-pin-layout-with-pi
+
+http://protocar.ddns.net/rangehood.php?mode=off
+
+/var/www/html
+
+gpio readall
+Use wPi Pinout (not BCM# or PIN#)
+gpio mode 25 out
+gpio write 25 1
+
+14.04.2017 14:56
+
+http://www.raspberrypi-tutorials.de/software/dyndns-mit-no-ip-fuer-den-raspberry-pi-einrichten.html
+
+
