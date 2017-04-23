@@ -4,7 +4,7 @@
 4. [IoT-Client (RPi Device A)](#IoT-Client)
 5. [Stabilization-Unit(RPi Device B)](#Stabilization-Unit)
 
-# Main-Unit 
+# Main Unit 
 ## (on Arduino Mega 2560)
 
 main_unit_v3_final.ino
