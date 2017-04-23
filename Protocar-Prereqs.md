@@ -45,4 +45,4 @@ There are 2 ways to install libraries in der IDE (IDE 1.6.2 / OSX 10.12.4):
 # Hardware-Basics
 - Electronic-foundations and using a voltagemeter is highly recommanded!!! 
 - if setup is modular then all units have to be gounded at a same point (1 same GND for all)
-- avoid mixing and handling high-voltages! ***RISK OF INJURIES AND DEATHS***
+- avoid mixing and handling high-voltages! **RISK OF INJURIES AND DEATHS**
