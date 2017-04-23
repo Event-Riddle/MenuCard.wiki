@@ -28,7 +28,7 @@ The following steps are only a recommendation. There are many options to customi
 - select the final visualization and size
 - set the color and save
 
-Hint: A card can aligned via drag'n'drop an a board.
+Hint: A card can aligned via drag'n'drop on a board.
 
 
 ***
