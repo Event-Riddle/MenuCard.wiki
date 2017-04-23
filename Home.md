@@ -25,7 +25,7 @@
   * Protocar
     * [Introduction](Protocar-Intro)  
     * Methodics
-        * [Ecosystem](Protocar-Ecosystem)
+        * [Ecosystem](Protocar-in-Ecosystem)
         * [Hardware-Architecture](Protocar-Architure)
         * [Hard-/Software-Prerequisites](Protocar-Prereqs)
         * [Setup - IBM Iot Gateway](Protocar-IoTGateway)
