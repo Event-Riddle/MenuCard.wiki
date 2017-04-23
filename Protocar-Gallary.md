@@ -11,15 +11,15 @@
 ***
 
 ## Series 1 Mk. 4
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk4.png)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk4.jpg)
 ***
 
 ## Series 1 Mk. 7
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk7.png)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk7.jpg)
 ***
 
 ## Series 1 Mk. 8
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk8.png)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk8.jpg)
 ***
 
 ## Series 1 Mk. 9
@@ -27,19 +27,19 @@
 ***
 
 ## Series 1 Mk. 10
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk10.png)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk10.jpg)
 ***
 
 ## Series 1 Mk. 11
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk11.png)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk11.jpg)
 ***
 
 ## Series 1 Mk. 12
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk2.png)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/s1mk2.jpg)
 ***
 
 ## Series 1 Mk. 0 (Redesigning-Phase)
-![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/allComp.png)
+![image](https://github.com/Event-Riddle/MenuCard/blob/master/img/gal/allComp.jpg)
 ***
 
 ## Series 1 Mk. 1
