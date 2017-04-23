@@ -16,6 +16,8 @@
     * Event-Handling Components
       * [Riddle-Screen](riddle-screen)
       * [Riddle-Correlator](correlator)
+  * OpenWhisk
+    * [OpenWhisk](open_whisk)
   * Third-Party Services
     * [Watson IoT](Protocar-IoTGateway)
     * [Honey-Pot](honey-pot)
