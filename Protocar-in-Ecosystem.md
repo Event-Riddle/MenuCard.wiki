@@ -3,6 +3,7 @@ Module A continuously sending all telemetry-data to watson iot in a unidirection
 Module A and B doesnt inact with eachother or repectively indipendent to eachother. 
  
 ![Arch1](https://github.com/Event-Riddle/MenuCard/blob/master/img/arch/arch_z1.png)
+
 Figure 1: Common-Architecture of Riddle
 
-The modules contains sub-ecosystems. For more information read 
+The modules contains sub-ecosystems. For more information read [Hardware-Architecture](Protocar-Architure)
