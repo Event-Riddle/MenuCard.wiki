@@ -19,3 +19,30 @@ auth-token=<your token>
 ```
 
 Note: If you lose your token you **must** generate a new token in watson iot. No, there is no way to optain the old token from watson iot ;)
+
+# Install Arduino-Library in Arduino IDE
+There are 2 ways to install libraries in der IDE (IDE 1.6.2 / OSX 10.12.4):
+
+### 1.Library-Manager
+
+- Start Arduino
+- Click `Sketch->Include Libraries->Library-Manager`
+- Search for necessary library
+- Highlight the libary by clicking once
+- Optional: Choose the version you want to install
+- Click `install`
+- Close the library-manager and compile/upload your sketch
+
+
+### 2.Manually adding a library
+
+- Start Arduino
+- Click `Sketch->Include Libraries->add library as zip`
+- Search for necessary library (zip or folder) on your local machine
+  Note: you are only referencing the library
+- Close the library-manager and compile/upload your sketch
+
+# Hardware-Basics
+- Electronic-foundations and using a voltagemeter is highly recommanded!!! 
+- if setup is modular then all units have to be gounded at a same point (1 same GND for all)
+- avoid mixing and handling high-voltages! ***RISK OF INJURIES AND DEATHS***
