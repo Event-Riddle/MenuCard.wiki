@@ -38,6 +38,8 @@ httpserv = http.createServer(app).listen(appEnv.port, function() {
 ```
 We have two api endpoints which are listenen to the post calls to activate and deactivate our event handler chain.
 **/ativate** activates our filter instans and passes the filter settings from the user interface.
+
+
 In addition, we pass to the filter our destination topic that we get from lucullus which is later needed from honeypot.
 ```
 // start filter
@@ -69,7 +71,7 @@ function stopFilter(){
 ```
 
 ### honeypot/honeypot.js
-honeypot is our control unit to initialize a filter instance, set up the connection to the source and target topic and to also disconnect the connection
+honeypot is our control unit to initialize a filter instance, set up the connection to the source and target topic and also to disconnect the topics.
 ```
 // connect honeypot
 var honeypot = require(__dirname + '/honeypot/honeypot');
@@ -87,7 +89,9 @@ function startFilter(options, topic){
 }
 ```
 
-As soon as an event message arrives to the source topic that we are listening, we send it through our previously created filterinstance. The filter decides if the event should be published to the target topic or should be droped
+As soon as an event message arrives to the source topic that we are listening, we send it through our previously created filterinstance.
+
+ The filter decides if the event should be published to the target topic or should be droped
 
 ```
     // Consumer
