@@ -109,6 +109,21 @@ We use the AngularJs pattern for mvc to divide our application into three interc
 
 `Cuisine / public / components / detail / widgetEditFilter / widgetEditFilter.ctrl.js`
 
+# Patterns MVC/MVW
+
+In the context of client-side JavaScript frameworks, you will find these patterns mentioned frequently.
+
+The MVC pattern separates the application concerns into three distinct parts—Model,View, and Controller. 
+Simply put, the Model represents the application data, a View represents the application’s user interface, and a Controller acts like a middleman between the other two parts 
+and also manages the overall application flow. 
+
+In the context of JavaScript applications, a Model is usually a JavaScript object or a collection of objects. 
+A View consists of HTML markup from the  document object model (DOM) tree. 
+A Controller acts as a layer that connects the Model and the View. The Controller might do tasks such as handling events, validating data, performing some business-specific processing, and changing the model data. 
+
+The “Whatever” used by the pattern can be a View Model or a Controller or whatever suits the application requirements. JavaScript frameworks such as AngularJS are based on the MVW pattern. 
+
+'Source' (Beginning SOLID Principles and Design Patterns for ASP.NET Developers). 
 # good to know
 
 ![ui_](https://github.com/Event-Riddle/MenuCard/blob/master/img/seviceApiDB.png)
