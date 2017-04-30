@@ -7,7 +7,7 @@ The basic idea is to add customer value by preventing unnecessary activations of
 
 ## Research Questions & Scope
 
-- How are present Event-Based Platforms (i.e. Amazon Lambda, Microsoft Azure Funktions) used on the market?
+- How are present Event-Based Platforms (i.e. Amazon Lambda, Microsoft Azure Functions) used on the market?
 
 - How incoming events can be handled useful and in an intelligent way so that only important  and relevant events are activating code on a event-based platform?
 
