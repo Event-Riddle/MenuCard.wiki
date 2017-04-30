@@ -22,7 +22,7 @@ This table should give an overview of Riddle specific tasks and their processors
 | Topic | Owner | Link
 |:-:|:-:|:-:
 | Riddle Architecture | JS | [link](design-notes)
-| Frontend Desing | CG | [link]()
+| Frontend Desing | CG | [link](Cuisine)
 | Data Design | CG, JS | **no-link**
 | API Design | CG, JS | **no link**
 

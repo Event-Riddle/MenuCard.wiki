@@ -9,7 +9,7 @@ var request = require('request');
 function main(params) {
 
 if(params.value >= 17){
-request.post(
+ request.post(
     'http://protocar.ddns.net/rangehood.php?mode=on&value='+params.value,
     //{ json: { key: 'value' } },
     function (error, response, body) {  
@@ -18,9 +18,9 @@ request.post(
             
         }
     }
-);
+ );
 }else{
-    request.post(
+ request.post(
     'http://protocar.ddns.net/rangehood.php?mode=off&value='+params.value,
     //{ json: { key: 'value' } },
     function (error, response, body) {  
@@ -29,7 +29,7 @@ request.post(
             
         }
     }
-);
+ );
 }
 return { message: params };
 }
