@@ -6,4 +6,4 @@
 * Project Members
   * [Julian Skupnjak [GorillaJulz] (Software Engineer @ IBM Bluemix)](julz)
   * Charalampos Georgiadis [Babis86] (Software Engineer @ axregio3)
-  * [Öznur Öner [eliquidbw] (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)](eliquidbw)
+  * [Öznur Öner [eliquidbw] (Technical Lead @ Center for Personalized Medicine / UKT-University Hospital Tübingen)](ooner)
