@@ -21,8 +21,8 @@ The [Publish-Subscribe Pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93su
 
 ...the pattern appear between the following componets:
 
-* `Lucullus` - `IoT Gateway`
-* `Lucullus` - Event-Handling components (`Riddle-Scrren`, `Riddle-Correlator`)
+* `Controller` - `IoT Gateway`
+* `Controller` - Event-Handling components (`Filter`, `Correlator`)
 * Between all Event-Handling components
 
 ## 3. Model View Whatever
