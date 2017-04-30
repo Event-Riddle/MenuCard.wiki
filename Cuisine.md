@@ -143,7 +143,6 @@ The interface provides three public methods to separate view logic and database 
 ```
 
 ## detail/service.api.js
-In order to offer faster data processing and static variables, a service interface was implemented. That offers a browser internal database.
 
 ` Cuisine/public/components/detail/service.api.js`
 
