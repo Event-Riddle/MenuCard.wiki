@@ -28,3 +28,7 @@ The [Publish-Subscribe Pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93su
 ## 3. Model View Whatever
 
 Described in the [Cuisine](cuisine) documentation.
+
+---
+
+Author: Julian Skupnjak
