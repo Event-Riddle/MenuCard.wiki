@@ -13,9 +13,9 @@ This table should give an overview of Riddle specific tasks and their processors
 
 | Topic  |  Owner | Link
 |:-:|:-:|:-:
-| RQ1  | OO  | [link]()  
+| RQ1  | OO  | [link](research_q1)  
 | RQ2 | CG  | [link](research_q2)
-| RQ3  | JS  | [link]()
+| RQ3  | JS  | [link](research_q3)
 
 **Riddle Design**
 
