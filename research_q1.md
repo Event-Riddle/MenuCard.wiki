@@ -1,7 +1,7 @@
 > How are present Event-Based Platforms (i.e. Amazon Lambda, Microsoft Azure) used on the market?
 
 # Microsoft Azure
-**Target**
+### Target
 Enterprise / Small-Business
 
 **Focus**
