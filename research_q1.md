@@ -1,14 +1,13 @@
 > How are present Event-Based Platforms (i.e. Amazon Lambda, Microsoft Azure) used on the market?
 
 # Microsoft Azure
-## Target:
+**Target**
 Enterprise / Small-Business
 
-## Focus:
+**Focus**
 Cloudservices for customers to provide ressources (i.e. apps, services, data)
 
-
-Products & Features (Selection):
+**Products & Features (Selection)**
 - Compute: Virtual Machines, Azure-Container-Service
 - Network: Virtual Network, Load Balancer, VPN Gateway, Azure DNS
 - Storage: Blob Storage, Queue Storage, File Storage, Backup
@@ -18,45 +17,47 @@ Products & Features (Selection):
 - IoT: IoT-Hub, Event-Hub, Notification-Hubs
 - Dev-Tools: Visual Studio Team Services, API Management, Dev-Tools and SDKs
 
-https://azure.microsoft.com/de-de/
+[more information...](https://azure.microsoft.com/de-de/)
 
+***
 
-amazon web services (aws) Lambda
-Focus:
+# amazon web services (aws) Lambda
+**Focus**
 Event-based code-triggering
 
-Products:
+**Products**
 AWS Lambda (Lambda-Functions)
 
-Features (Selection):
+**Features (Selection)**
 - event-based triggering individual custom-codes
 - combining with other Amazon-Service like Amazon S3-Bucket and Amazon Dynamo-DB-Tables
 - using backend-services on-demand
 - serverless architecture (Hypervisor, OS etc. will be provided automaticly)
 - Automaticly upscaling by usage-overhead caused by custom-codes
 
-https://aws.amazon.com/de/lambda/details/
+[more informations...](https://aws.amazon.com/de/lambda/details/)
 
+***
 
-Google Analytics
-Target:
+# Google Analytics
+**Target**
 Enterprise / Small-Business
 
-Focus:
+**Focus**
 Providing digital analytic tools for companys to analyse their specific customer-data from all touchpoints. 
 
-Products:
+**Products**
 - Google Analytics (free)
 - Goolge Analytics (monthly-payment)
 
-Field of application:
+**Field of application**
 - Content-Analysis
 - Social-Interaction-Analysis
 - Mobile-Traffic-Analysis
 - Conversion-Analysis
 - Advertisement-Analysis
 
-Features (Selection):
+**Features (Selection)**
 Data Collection & Management
 - APIs to collect, optain, gather data from internet-connected third-party systems (i.e. CRM, POS, Devices)
 - Custom Variables including custom dimensions, custom metrics and calculated metrics
@@ -74,7 +75,7 @@ Data Activation
 - Intelligence and automated anormaly Detection sends (proactive) alerts in case of anomalies
 - Predictive Analytics
 
-https://www.google.de/intl/de_ALL/analytics/index.html
+[more information...](https://www.google.de/intl/de_ALL/analytics/index.html)
 
 
 
