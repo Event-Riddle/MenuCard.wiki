@@ -5,6 +5,7 @@
 Enterprise / Small-Business
 
 **Focus**
+
 Cloudservices for customers to provide ressources (i.e. apps, services, data)
 
 **Products & Features (Selection)**
