@@ -30,7 +30,7 @@ This table should give an overview of Riddle specific tasks and their processors
 
 | Topic | Owner | Link
 |:-:|:-:|:-:
-| Use Cases | CG, OO, JS | [no-link]()
+| Use Cases | CG, OO, JS | [link](https://github.com/Event-Riddle/MenuCard/wiki/project-scenario)
 | Data Simulation | OO | [no-link]()
 | Protocar | OO | [link]()
 
