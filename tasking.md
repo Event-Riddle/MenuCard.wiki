@@ -30,8 +30,8 @@ This table should give an overview of Riddle specific tasks and their processors
 
 | Topic | Owner | Link
 |:-:|:-:|:-:
-| Use Cases | CG, OO, JS | [link]()
-| Data Simulation | OO | [link]()
+| Use Cases | CG, OO, JS | [no-link]()
+| Data Simulation | OO | [no-link]()
 | Protocar | OO | [link]()
 
 
@@ -50,5 +50,5 @@ This table should give an overview of Riddle specific tasks and their processors
 
 | Service | Owner | Link
 |:-:|:-:|:-:
-| IoT Gateway | OO, JS| [link]()
-| CloudAMQP | CG, JS | [link]()
+| IoT Gateway | OO, JS| [link](Protocar-IoTGateway)
+| CloudAMQP | CG, JS | [link](honey-pot)
