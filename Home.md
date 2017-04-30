@@ -3,12 +3,13 @@
 
 * General
   * [About](About)
-  * [How to use this wiki](howto)
   * [Riddle-Specific Links](Links)
+  * [Tasking](tasking)
 * Project
   * [Project Definition](project-definition)
   * [Project Scenario](project-scenario)
   * [Design Notes](design-notes)  
+  * [Design Pattern](patterns)
   * Microservices
     * [Cuisine](Cuisine)
     * [Lucullus](lucullus)
@@ -33,3 +34,5 @@
     * [Implementations](Protocar-Implementations)
     * [Protocar-Gallary](Protocar-Gallary)
     * [Sources](Protocar-Sources)
+* Vision
+    * [Cognitive]
