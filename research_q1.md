@@ -4,11 +4,13 @@
 ### Target
 Enterprise / Small-Business
 
-**Focus**
-
+### Focus
 Cloudservices for customers to provide ressources (i.e. apps, services, data)
 
-**Products & Features (Selection)**
+### Field of application
+various
+
+### Products & Features (Selection)
 - Compute: Virtual Machines, Azure-Container-Service
 - Network: Virtual Network, Load Balancer, VPN Gateway, Azure DNS
 - Storage: Blob Storage, Queue Storage, File Storage, Backup
@@ -23,13 +25,16 @@ Cloudservices for customers to provide ressources (i.e. apps, services, data)
 ***
 
 # amazon web services (aws) Lambda
-**Focus**
+### Focus
 Event-based code-triggering
 
-**Products**
+### Products
 AWS Lambda (Lambda-Functions)
 
-**Features (Selection)**
+### Field of application
+various
+
+### Features (Selection)
 - event-based triggering individual custom-codes
 - combining with other Amazon-Service like Amazon S3-Bucket and Amazon Dynamo-DB-Tables
 - using backend-services on-demand
@@ -41,37 +46,37 @@ AWS Lambda (Lambda-Functions)
 ***
 
 # Google Analytics
-**Target**
+### Target
 Enterprise / Small-Business
 
-**Focus**
+### Focus
 Providing digital analytic tools for companys to analyse their specific customer-data from all touchpoints. 
 
-**Products**
+### Products
 - Google Analytics (free)
 - Goolge Analytics (monthly-payment)
 
-**Field of application**
+### Field of application
 - Content-Analysis
 - Social-Interaction-Analysis
 - Mobile-Traffic-Analysis
 - Conversion-Analysis
 - Advertisement-Analysis
 
-**Features (Selection)**
-Data Collection & Management
+### Features (Selection)
+**Data Collection & Management**
 - APIs to collect, optain, gather data from internet-connected third-party systems (i.e. CRM, POS, Devices)
 - Custom Variables including custom dimensions, custom metrics and calculated metrics
 - Data import from external sources and combination with google-analytics -collected data
 - Native data onboarding integration with other Google products like AdWords, AdSense etc.
 
-Data Analysis, Visualization and Reporting
+**Data Analysis, Visualization and Reporting**
 - Access to collected data
 - Filtering and manipulation inbound and/or processed data
 - Reporting in real-time over computer or mobile app
 - Vizualization and montionring on shareable dashboards
 
-Data Activation
+**Data Activation**
 - segmention-based feature-activiation (i.e. personalized advertisement for a user-segment like teenagers etc.)
 - Intelligence and automated anormaly Detection sends (proactive) alerts in case of anomalies
 - Predictive Analytics
