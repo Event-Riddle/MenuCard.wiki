@@ -1,3 +1,4 @@
+[< back](https://github.com/Event-Riddle/MenuCard/wiki)
 > How are present Event-Based Platforms (i.e. Amazon Lambda, Microsoft Azure) used on the market?
 
 # Microsoft Azure
